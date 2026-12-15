@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Файлы — общий список",
+    "file": "01-files-list.png",
+    "url": "https://magazinonce.amocrm.ru/files/list/",
+    "trigger": "Маршрут /files/list/",
+    "state": "Состояние по умолчанию",
+    "description": "Фактический список файлов аккаунта, столбцы, действия и сведения о дисковом пространстве.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Файлы — состояние после нажатия «Ещё»",
+    "file": "02-files-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/files/list/",
+    "trigger": "Файлы → Ещё",
+    "state": "0 файлов; видимое меню не открылось",
+    "description": "После нажатия «Ещё» интерфейс остался в исходном состоянии; отдельные пункты меню на экране не появились.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Файлы — поиск без результатов",
+    "file": "04-files-search-empty.png",
+    "url": "https://magazinonce.amocrm.ru/files/list/?term=PDF",
+    "trigger": "Поле «Поиск» → PDF → Enter",
+    "state": "Текстовый фильтр PDF; 0 файлов",
+    "description": "Пустое состояние списка после текстового поиска; файлы не создавались.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

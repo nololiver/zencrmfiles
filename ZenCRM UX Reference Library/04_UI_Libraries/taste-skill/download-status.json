@@ -1,0 +1,16 @@
+{
+  "id": "taste-skill",
+  "source": "https://github.com/Leonxlnx/taste-skill",
+  "original_raw": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/SKILL.md",
+  "original_http_status": 404,
+  "raw": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/SKILL.md",
+  "file": "files/skills/taste-skill/SKILL.md",
+  "status": "downloaded",
+  "http_status": 200,
+  "error": null,
+  "note_ru": "Первоначальный адрес в корне репозитория вернул 404. Фактический путь найден через публичное GitHub API; сохранён настоящий SKILL.md.",
+  "repository_docs": [
+    "../repository-docs/Leonxlnx__taste-skill/README.md",
+    "../repository-docs/Leonxlnx__taste-skill/LICENSE"
+  ]
+}

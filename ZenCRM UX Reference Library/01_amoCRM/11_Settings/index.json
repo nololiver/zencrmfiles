@@ -1,0 +1,380 @@
+[
+  {
+    "title": "Настройки: обзор обновления Весна 2026",
+    "file": "01-settings-entry.png",
+    "url": "https://magazinonce.amocrm.ru/settings/new_version/",
+    "trigger": "Главное меню → Настройки → Обновление ВЕСНА 2026",
+    "state": "ready",
+    "description": "Точка входа в настройки и фактическое левое меню раздела.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки аккаунта",
+    "file": "02-general-settings.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Настройки → Общие настройки",
+    "state": "ready",
+    "description": "Название и адрес аккаунта, региональные параметры, периодические покупки, счета и товары.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Счет и оплата",
+    "file": "03-billing.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pay/",
+    "trigger": "Настройки → Счет и оплата",
+    "state": "ready",
+    "description": "Пробная подписка, тарифы и платные опции; заказ и покупки не выполнялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Пользователи",
+    "file": "04-users.png",
+    "url": "https://magazinonce.amocrm.ru/settings/users/",
+    "trigger": "Настройки → Пользователи",
+    "state": "ready",
+    "description": "Список пользователей, группа, права администратора и счетчики сущностей.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Чаты и мессенджеры",
+    "file": "05-communications.png",
+    "url": "https://magazinonce.amocrm.ru/settings/communications/",
+    "trigger": "Настройки → Чаты и мессенджеры",
+    "state": "ready",
+    "description": "imBox, центр уведомлений, шаблоны ответов, список ботов и онлайн-чаты; подключения не выполнялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Безопасность аккаунта",
+    "file": "06-security.png",
+    "url": "https://magazinonce.amocrm.ru/settings/security/",
+    "trigger": "Настройки → Безопасность",
+    "state": "ready",
+    "description": "События информационной безопасности и действия журналирования; настройки не изменялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Настройки amoAI",
+    "file": "07-amo-ai-settings.png",
+    "url": "https://magazinonce.amocrm.ru/settings/ai/",
+    "trigger": "Настройки → amoAI",
+    "state": "ready",
+    "description": "Страница подключения amoAI и предложений ответов; AI не подключался и не вызывался.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Профиль пользователя",
+    "file": "08-profile.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Меню аккаунта → профиль",
+    "state": "ready",
+    "description": "Основные данные профиля, ключи доступа и начало раздела двухэтапной проверки; пароль не отображается.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Управление группами пользователей",
+    "file": "09-user-groups.png",
+    "url": "https://magazinonce.amocrm.ru/settings/users/",
+    "trigger": "Пользователи → Настройка групп",
+    "state": "ready",
+    "description": "Модальное окно существующей группы и пустое поле новой группы; сохранение не выполнялось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Права текущего администратора: просмотр ограничен",
+    "file": "10-user-permissions.png",
+    "url": "https://magazinonce.amocrm.ru/settings/users/",
+    "trigger": "Пользователи → Алекс",
+    "state": "blocked",
+    "description": "Открыта карточка пользователя; amoCRM сообщает, что собственные права настраивать нельзя. Других пользователей в аккаунте нет.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Редактор воронки сделок",
+    "file": "11-pipeline-settings.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Сделки → Настроить",
+    "state": "ready",
+    "description": "Источники сделок, скоринг, этапы и места добавления триггеров; элементы не добавлялись и не удалялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Воронка: создание покупателя и причины отказа",
+    "file": "12-loss-reasons.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Редактор воронки → прокрутка к закрытым этапам → Причины отказа → Настроить",
+    "state": "ready",
+    "description": "Существующие причины отказа и параметры создания покупателя; редактирование и сохранение не выполнялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общий редактор воронки: hover-действия этапа",
+    "file": "13-stage-settings.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Редактор воронки → наведение на заголовок этапа «Заявка получена»",
+    "state": "ready",
+    "description": "Общий редактор воронки с hover-действиями в заголовке этапа; это не отдельная форма настроек этапа. Этап не изменялся и не удалялся.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Сделки: меню Ещё",
+    "file": "14-leads-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Сделки → Ещё",
+    "state": "ready",
+    "description": "Импорт, экспорт, внешний вид карточки, поиск дублей, массовые действия, сортировка и автообновление.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Контакты: меню Ещё",
+    "file": "15-lists-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+    "trigger": "Списки → Контакты → Ещё",
+    "state": "ready",
+    "description": "Печать, экспорт, импорт, настройки таблицы, бизнес-процессы и поиск дублей.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Пользователи: меню Ещё",
+    "file": "16-users-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/settings/users/",
+    "trigger": "Настройки → Пользователи → Ещё",
+    "state": "ready",
+    "description": "Доступные пункты «Лог авторизаций» и «Настройка групп».",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: список часовых поясов",
+    "file": "17-general-timezone-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Часовой пояс",
+    "state": "ready",
+    "description": "Раскрытый список часовых поясов; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: список стран",
+    "file": "18-general-country-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Страна",
+    "state": "ready",
+    "description": "Раскрытый список стран; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: форматы даты",
+    "file": "19-general-date-format-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Формат даты",
+    "state": "ready",
+    "description": "Доступные форматы даты; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: форматы времени",
+    "file": "20-general-time-format-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Формат времени",
+    "state": "ready",
+    "description": "Варианты 12 и 24 часа; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: список валют",
+    "file": "21-general-currency-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Валюта",
+    "state": "ready",
+    "description": "Раскрытый список валют; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Общие настройки: порядок имен контактов",
+    "file": "22-general-contact-name-order-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Порядок имен контактов",
+    "state": "ready",
+    "description": "Варианты «Имя, Фамилия» и «Фамилия, Имя»; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Внешний вид карточки сделки",
+    "file": "23-card-layout-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Сделки → Ещё → Внешний вид карточки",
+    "state": "ready",
+    "description": "Выбор полей карточки, аватарки контакта и последнего сообщения; сохранение не выполнялось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Импорт сделок",
+    "file": "24-leads-import.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Сделки → Ещё → Импорт",
+    "state": "ready",
+    "description": "Начальное окно импорта из Excel/CSV и Google Таблиц. Файл не загружался; Google OAuth не открывался, поэтому сопоставление столбцов blocked.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Импорт контактов",
+    "file": "25-contacts-import.png",
+    "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+    "trigger": "Списки → Контакты → Ещё → Импорт",
+    "state": "ready",
+    "description": "Начальное окно импорта контактов из таблицы или Google Таблиц. Для продолжения нужны файл либо внешние учётные данные Google; оба пути blocked.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Лог авторизаций",
+    "file": "26-authorization-log.png",
+    "url": "https://magazinonce.amocrm.ru/authlog/list/",
+    "trigger": "Настройки → Пользователи → Ещё → Лог авторизаций",
+    "state": "ready",
+    "description": "Дата, тип, пользователь, страница, IP-адрес и браузер авторизаций; выход из сеансов не выполнялся.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Настройка свойств полей и групп",
+    "file": "27-lead-fields-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Существующая сделка → вкладка Настроить",
+    "state": "ready",
+    "description": "Группы «Основное», «Статистика», «Файлы» и поля сделки, контактов и компаний.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Пустая форма поля и обязательность по этапам",
+    "file": "28-field-type-selector.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → Настроить → Добавить поле",
+    "state": "ready",
+    "description": "Просмотр пустой формы: тип «Текст», «Только из API» и «Обязательное для выбранных этапов». Поле не создавалось, флажки не переключались.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Настройки существующего поля «Телефон»",
+    "file": "29-existing-field-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → Настроить → Поля контактов → Телефон",
+    "state": "ready",
+    "description": "Существующее поле и параметр обязательности для выбранных этапов; изменения не вносились.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Форма добавления вкладки и группы полей",
+    "file": "30-field-group-form.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → Настроить → плюс рядом с группами",
+    "state": "ready",
+    "description": "Просмотр пустой формы новой вкладки/группы; название не вводилось, группа не создавалась.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Доступные типы полей",
+    "file": "31-field-type-options.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Форма поля → раскрыть тип «Текст»",
+    "state": "ready",
+    "description": "Список типов: текст, число, флаг, список, мультисписок, дата, ссылка, текстовая область, переключатель, короткий адрес, адрес, день рождения, юр. лицо, дата и время, файл. Значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Профиль: двухэтапная проверка и сеансы",
+    "file": "32-profile-sessions.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Профиль → прокрутка к разделу Сеансы",
+    "state": "ready",
+    "description": "Способы 2-этапной проверки и авторизованные устройства; ключи, 2FA и завершение сеансов не активировались.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Профиль: настройки уведомлений",
+    "file": "33-profile-notifications.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Профиль → Настройки уведомлений",
+    "state": "ready",
+    "description": "Основные, email, мобильные и браузерные уведомления, Telegram и расписания; значения не переключались.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Настройка регулярного отчета",
+    "file": "34-profile-report-form.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Профиль → Настройки уведомлений → Регулярный отчет → Настроить",
+    "state": "ready",
+    "description": "Периодичность, состав отчета, фильтры и виджеты; отчет не отправлялся, изменения не сохранялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Обращения, NPS и правила бесед",
+    "file": "35-communications-nps.png",
+    "url": "https://magazinonce.amocrm.ru/settings/communications/",
+    "trigger": "Чаты и мессенджеры → Обращения и NPS",
+    "state": "ready",
+    "description": "Онлайн-чаты, NPS, автозакрытие беседы и правила создания бесед; сброс и редактирование не выполнялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Карточка сделки: вход в настройки полей",
+    "file": "36-lead-card-fields-entry.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Сделки → существующая сделка",
+    "state": "ready",
+    "description": "Исходная карточка существующей сделки с видимой вкладкой «Настроить» для перехода к полям и группам.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Личные чаты и меню по роли пользователя",
+    "file": "37-general-menu-roles.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Личные чаты и настройка левого меню",
+    "state": "ready",
+    "description": "Создание группового чата и видимость пунктов меню для всех пользователей; значения не изменялись.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Файлы: загрузка и правила удаления",
+    "file": "38-general-file-rules.png",
+    "url": "https://magazinonce.amocrm.ru/settings/",
+    "trigger": "Общие настройки → Автоматическая загрузка больших файлов и Удаление файлов",
+    "state": "ready",
+    "description": "Правила загрузки больших файлов и таблица правил удаления; новое правило не создавалось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Безопасность: IP, резервное копирование и SSO",
+    "file": "39-security-backup.png",
+    "url": "https://magazinonce.amocrm.ru/settings/security/",
+    "trigger": "Безопасность → Резервное копирование",
+    "state": "ready",
+    "description": "Белый список IP, периодическое резервное копирование и начало SSO. Резервное копирование и создание подключения не запускались.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Резервное копирование: варианты периодичности",
+    "file": "40-security-backup-options.png",
+    "url": "https://magazinonce.amocrm.ru/settings/security/",
+    "trigger": "Безопасность → Резервное копирование → Делать резервное копирование",
+    "state": "ready",
+    "description": "Варианты «Никогда», «Раз в неделю», «Раз в месяц»; значение не выбиралось.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Выбор воронки",
+    "file": "41-pipeline-selector.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Редактор воронки → раскрыть название воронки",
+    "state": "ready",
+    "description": "Список существующих воронок и видимый пункт добавления; новая воронка не создавалась.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Подсказки для этапа воронки",
+    "file": "42-stage-hints-form.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Редактор воронки → Заявка получена → Добавить подсказки",
+    "state": "ready",
+    "description": "Форма подсказок для новичка, опытного пользователя и мастера. Это не форма чек-листа; текст не вводился и не сохранялся.",
+    "source": "amoCRM live UI"
+  }
+]

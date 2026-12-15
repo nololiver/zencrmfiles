@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-15T00:57:35.380881+00:00",
+  "status": "passed",
+  "scope": "File integrity, required directories, capture metadata, secret scan and duplicate detection.",
+  "screenshotsOnDisk": 374,
+  "uniqueImageContents": 397,
+  "blockedStatesDocumented": 31,
+  "errors": [],
+  "warnings": [
+    {
+      "type": "identical_image_content",
+      "groups": [
+        [
+          "02_Bitrix24/images/20739996/01-image__3_.jpg",
+          "02_Bitrix24/images/24472204/01-image__3_.jpg",
+          "02_Bitrix24/images/25198874/01-image__3_.jpg",
+          "02_Bitrix24/images/25763843/01-image__3_.jpg",
+          "02_Bitrix24/images/25766191/01-image__3_.jpg",
+          "02_Bitrix24/images/25778719/01-image__3_.jpg",
+          "02_Bitrix24/images/25865519/01-image__3_.jpg",
+          "02_Bitrix24/images/8807085/01-image__3_.jpg"
+        ],
+        [
+          "02_Bitrix24/images/24207198/01-photo.jpeg",
+          "02_Bitrix24/images/24279544/01-photo.jpeg",
+          "02_Bitrix24/images/26091311/01-photo.jpeg",
+          "02_Bitrix24/images/26096627/01-photo.jpeg"
+        ],
+        [
+          "06_ZenCRM_Prototypes/02-route-commerce.png",
+          "06_ZenCRM_Prototypes/06-route-commerce-catalogs.png"
+        ]
+      ]
+    }
+  ],
+  "documentationIndexFormats": "Documentation download indexes retain their source-specific audit fields; matrix.csv provides the common normalized schema."
+}

@@ -1,0 +1,859 @@
+{
+  "source": "https://magazinonce.amocrm.ru/",
+  "capturedAt": "2026-12-14T14:10:35.948Z",
+  "readOnly": true,
+  "sections": {
+    "Рабочий стол": {
+      "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514",
+      "title": "amoCRM: Рабочий стол, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nСОБЫТИЯ\nmagazinonce\nСегодня\nВчера\nНеделя\nМесяц\nВсе\nМои\nНастроить\nПРОСРОЧЕННЫЕ ЗАДАЧИ\n0\n \n0\nза неделю\nВЫПОЛНЕННЫЕ ЗАДАЧИ\n0\nза неделю\nЗАДАЧИ К ВЫПОЛНЕНИЮ\n0\n \n0\nза неделю\nСДЕЛОК БЕЗ ЗАДАЧ\n1\n0 ₽\n0\nза неделю\nНедостаточно данных для отображения\nИСТОЧНИКИ СДЕЛОК\nСДЕЛКИ ПО МЕНЕДЖЕРАМ\n1\n0\nза неделю\n \nАлекс\n1 сделка (0 ₽) \n0\nНедостаточно данных для отображения\nНастройтевиджет для корректной работы\nЦЕЛИ\nПо бюджету\nПо количеству\n0\n25%\n50%\n75%\n100%\n-/-\nиз -/-\nИСПОЛЬЗОВАНИЕ СИСТЕМЫ ЗА НЕДЕЛЮ\nЗа неделю\nАлекс\n0 м. \n4 ч. \nНедостаточно данных для отображения\nПОСЛЕДНИЕ ФАЙЛЫ\nPDF\nPDF\nPDF\nPDF\nPDF\nPDF\nПРОГНОЗ ПРОДАЖ\n-/-\n-/-\n-/-\n-/-\nСделок в работе\nсейчас\nПо прошествии\n20 дней\nПо прошествии\n40 дней\nПо прошествии\n60 дней\nВХОДЯЩИЕ ЗВОНКИ\n0\nза неделю\nИСХОДЯЩИЕ ЗВОНКИ\n0\nза неделю\nПРИМЕЧАНИЙ\n0\nза неделю\nУСПЕШНЫЕ СДЕЛКИ\n0\n \nОБРАБОТАННЫЕ БЕСЕДЫ\n \nИНДЕКС ПОТРЕБИТЕЛЬСКОЙ ЛОЯЛЬНОСТИ (NPS)\nNPS*\n-/-\n-/-\n-/-\n-/-\n*NPS позволяет оценить уровень удовлетворенности клиентов. Формула расчета: % Сторонников - % Критиков\nИСХОДЯЩИЕ СООБЩЕНИЯ ПО МЕНЕДЖЕРАМ\n \nВХОДЯЩИЕ СООБЩЕНИЯ\n \nСРЕДНЕЕ ВРЕМЯ ОТВЕТА",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "0",
+          "href": "https://magazinonce.amocrm.ru/todo/list/?sel=failed&filter%5Bstatus%5D%5B0%5D=failed"
+        },
+        {
+          "text": "0",
+          "href": "https://magazinonce.amocrm.ru/events/list/?filter%5Bdate_preset%5D=current_week&filter%5Bevent_type%5D%5B0%5D=29&filter%5Bdynamic%5D=Y&useFilter=y"
+        },
+        {
+          "text": "0",
+          "href": "https://magazinonce.amocrm.ru/todo/list/?filter%5Bstatus%5D%5B0%5D=uncompl"
+        },
+        {
+          "text": "1",
+          "href": "https://magazinonce.amocrm.ru/leads/list/?sel=leads_without_tasks&filter%5Btasks%5D%5B0%5D=no_tasks&useFilter=y"
+        },
+        {
+          "text": "1",
+          "href": "https://magazinonce.amocrm.ru/leads/list/?filter%5Bfilter_date_switch%5D=in-work"
+        },
+        {
+          "text": "Алекс",
+          "href": "https://magazinonce.amocrm.ru/leads/list/?filter%5Bfilter_date_switch%5D=in-work&filter%5Bmain_user%5D%5B0%5D=14551786"
+        },
+        {
+          "text": "1 сделка (0 ₽)",
+          "href": "https://magazinonce.amocrm.ru/leads/list/?filter%5Bfilter_date_switch%5D=in-work&filter%5Bmain_user%5D%5B0%5D=14551786"
+        },
+        {
+          "text": "Настройте",
+          "href": "https://magazinonce.amocrm.ru/stats/goals/settings/"
+        },
+        {
+          "text": "-/-",
+          "href": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514"
+        },
+        {
+          "text": "из -/-",
+          "href": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514"
+        }
+      ],
+      "screenshot": "01_Application_Shell/01-рабочий-стол.png"
+    },
+    "Сделки": {
+      "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+      "title": "amoCRM: Сделки, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nСДЕЛКИ\nВид\n1 сделка:\n0 ₽\nЕЩЕ\nНАСТРОИТЬ\nНОВАЯ СДЕЛКА\nЗАЯВКА ПОЛУЧЕНА\n1 сделка:0 ₽\nБыстрое добавление\nИван Петров\n12.12.2026\nОптовая продажа электроники\nНет задач\nВСТРЕЧА ПРОВЕДЕНА\n0 сделок:0 ₽\nЗАКАЗ ПОДТВЕРЖДЁН\n0 сделок:0 ₽\nОПЛАТА ПОЛУЧЕНА\n0 сделок:0 ₽\nЗАЯВКА ПОЛУЧЕНА\nВСТРЕЧА ПРОВЕДЕНА\nЗАКАЗ ПОДТВЕРЖДЁН\nОПЛАТА ПОЛУЧЕНА\n🎁 Вам подарок: повысим тариф за наш счет\nПолучить подарок",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "НАСТРОИТЬ",
+          "href": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514?dp_entry_point=lead_automate"
+        },
+        {
+          "text": "НОВАЯ СДЕЛКА",
+          "href": "https://magazinonce.amocrm.ru/leads/add/?pipeline_id=11615514"
+        },
+        {
+          "text": "Оптовая продажа электроники",
+          "href": "https://magazinonce.amocrm.ru/leads/detail/36286293"
+        }
+      ],
+      "screenshot": "01_Application_Shell/02-сделки.png"
+    },
+    "imBox": {
+      "url": "https://magazinonce.amocrm.ru/imbox/",
+      "title": "amoCRM: imBox, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nВсего: 0\n Бесед не найдено\n🎁 Вам подарок: повысим тариф за наш счет\nПолучить подарок",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        }
+      ],
+      "screenshot": "01_Application_Shell/03-imbox.png"
+    },
+    "Задачи": {
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/month/?skip_filter=Y&useFilter=y&sel=180084098",
+      "title": "amoCRM: Задачи, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nДЕНЬ\nНЕДЕЛЯ\nМЕСЯЦ\nЕЩЕ\nСИНХРОНИЗИРОВАТЬ\nДОБАВИТЬ ЗАДАЧУ\nФильтр\nПн\tВт\tСр\tЧт\tПт\tСб\tВс\n\n\n\t\t\t\t\t\t\n30\t1\n1 дек 2026\n\t2\t3\t4\t5\t6\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n7\t8\t9\t10\t11\t12\t13\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n14\t15\t16\t17\t18\t19\t20\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n21\t22\t23\t24\t25\t26\t27\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n28\t29\t30\t31\t1\n1 янв 2027\n\t2\t3\n\t\t\t\t\t\t\nСегодня",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "ДЕНЬ",
+          "href": "https://magazinonce.amocrm.ru/todo/calendar/day/"
+        },
+        {
+          "text": "НЕДЕЛЯ",
+          "href": "https://magazinonce.amocrm.ru/todo/calendar/week/"
+        },
+        {
+          "text": "МЕСЯЦ",
+          "href": "https://magazinonce.amocrm.ru/todo/calendar/month/"
+        }
+      ],
+      "screenshot": "01_Application_Shell/04-задачи.png"
+    },
+    "AI-агенты и боты": {
+      "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+      "title": "amoCRM: AI-агенты и боты, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nАГЕНТЫ И БОТЫ\nАгент внутри продукта\nВнешние агенты\nРасходование токенов\n\nСкоро\n\nСкоро здесь будет доступна статистика использования токенов. Вы сможете отслеживать расход и контролировать работу AI-агента.\n\nВаши боты\nСписок ботов\n\nВы можете заранее создавать ботов и использовать их в триггерах, а так же редактировать существующие\n\n\t\nНАЗВАНИЕ\n\t\nТРИГГЕРЫ\n\t\nКОНВЕРСИЯ\n\t\nВСЕГО ЗАПУСКОВ\n\t\nВСЕГО ЗАПУЩЕНО\n\n\n\t\nСоздать\n нового бота\n или \nимпортировать\n\t\n\t\n \n\t\n \n\t\n \n\n\n\t\nБот для NPS\n\t\n\t\n0%\n\t\n0\n\t\n0\n🎁 Вам подарок: повысим тариф за наш счет\nПолучить подарок",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "Бот для NPS",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/#"
+        }
+      ],
+      "screenshot": "01_Application_Shell/05-ai-агенты-и-боты.png"
+    },
+    "Списки": {
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "title": "amoCRM: Компании, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nСПИСКИ\nКонтакты\nКомпании\nВсе контакты и компании\nФайлы\nДобавить список\nКОМПАНИИ\n0 компаний\nЕЩЕ\nДОБАВИТЬ КОМПАНИЮ\nДополнительные поля\nWeb (компания)\nАвтор изменения\nАдрес (компания)\nБлижайшая задача\nДата изменения\nДата создания\nДолжность (контакт)\nКем создан\nОтветственный\nСделки\nГотово\nОтменить\nДля всех пользователей аккаунта\n\t\nНАИМЕНОВАНИЕ\n\t\nКОМПАНИЯ\n\t\nТЕЛЕФОН\n\t\nEMAIL\n\nК сожалению, контактов с выбранными вами условиями не найдено. Показать все",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "Контакты",
+          "href": "https://magazinonce.amocrm.ru/contacts/list/contacts/"
+        },
+        {
+          "text": "Компании",
+          "href": "https://magazinonce.amocrm.ru/contacts/list/companies/"
+        },
+        {
+          "text": "Все контакты и компании",
+          "href": "https://magazinonce.amocrm.ru/contacts/list/"
+        },
+        {
+          "text": "Файлы",
+          "href": "https://magazinonce.amocrm.ru/files/list/"
+        },
+        {
+          "text": "ДОБАВИТЬ КОМПАНИЮ",
+          "href": "https://magazinonce.amocrm.ru/companies/add/"
+        },
+        {
+          "text": "Показать все",
+          "href": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y"
+        }
+      ],
+      "screenshot": "01_Application_Shell/06-списки.png"
+    },
+    "Почта": {
+      "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+      "title": "amoCRM: Все входящие, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nВСЕ ВХОДЯЩИЕ\nНАСТРОЙКИ\nНАПИСАТЬ\nДополнительные поля\nГотово\nОтменить\n\t\nОТ КОГО\n\t\nСДЕЛКА, ТЕМА И СООБЩЕНИЕ\n\t\nДАТА\n\nК сожалению, писем не найдено.",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "НАСТРОЙКИ",
+          "href": "https://magazinonce.amocrm.ru/mail/settings/"
+        },
+        {
+          "text": "НАПИСАТЬ",
+          "href": "https://magazinonce.amocrm.ru/mail/thread/new/"
+        }
+      ],
+      "screenshot": "01_Application_Shell/07-почта.png"
+    },
+    "Аналитика": {
+      "url": "https://magazinonce.amocrm.ru/events/list/",
+      "title": "amoCRM: События, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\nАНАЛИТИКА\nАнализ продаж\nСводный отчет\nОтчет по сотрудникам\nСписок событий\nЗвонки\nЦели\nФильтр\n3 события\nДополнительные поля\nГотово\nОтменить\nДля всех пользователей аккаунта\nДАТА\n\t\nАВТОР\n\t\nОБЪЕКТ\n\t\nНАЗВАНИЕ\n\t\nСОБЫТИЕ\n\t\nЗНАЧЕНИЕ ДО\n\t\nЗНАЧЕНИЕ ПОСЛЕ\n\n\n12.12.2026 20:57\n\t\nАлекс\n\t\nСделка\n\t\nОптовая продажа электроники\n\t\nИзменение поля \"Название\"\n\t\n\t\nОптовая продажа электроники\n\n\n12.12.2026 20:57\n\t\nАлекс\n\t\nКонтакт\n\t\nИван Петров\n\t\nНовый контакт\n\t\n\t\n\n\n12.12.2026 20:57\n\t\nАлекс\n\t\nСделка\n\t\nОптовая продажа электроники\n\t\nНовая сделка\n\t\n\t\n\nОтображать строк:\n\n50",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "Анализ продаж",
+          "href": "https://magazinonce.amocrm.ru/stats/pipeline/"
+        },
+        {
+          "text": "Сводный отчет",
+          "href": "https://magazinonce.amocrm.ru/stats/consolidated/"
+        },
+        {
+          "text": "Отчет по сотрудникам",
+          "href": "https://magazinonce.amocrm.ru/stats/by_activities/"
+        },
+        {
+          "text": "Список событий",
+          "href": "https://magazinonce.amocrm.ru/events/list/"
+        },
+        {
+          "text": "Звонки",
+          "href": "https://magazinonce.amocrm.ru/stats/calls/"
+        },
+        {
+          "text": "Цели",
+          "href": "https://magazinonce.amocrm.ru/stats/goals/"
+        },
+        {
+          "text": "Сделка",
+          "href": "https://magazinonce.amocrm.ru/leads/detail/36286293"
+        },
+        {
+          "text": "Контакт",
+          "href": "https://magazinonce.amocrm.ru/contacts/detail/41783083"
+        },
+        {
+          "text": "Сделка",
+          "href": "https://magazinonce.amocrm.ru/leads/detail/36286293"
+        }
+      ],
+      "screenshot": "01_Application_Shell/08-аналитика.png"
+    },
+    "amoМаркет": {
+      "url": "https://magazinonce.amocrm.ru/amo-market/",
+      "title": "amoCRM: amoМаркет, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\namo\nМАРКЕТ\nWEB HOOKS\nУстановленные\nВыбор amoCRM\nАмма и агенты\nНовое\nЧаты и мессенджеры\nТелефония\nEmail и SMS рассылки\nИнтеграция с веб-сайтом\nУправление задачами\nРекомендации дня\nMAX\nУстановить бесплатно\nАмма и агенты\nЧаты и мессенджеры\nТелефония",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "Установленные",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-installed"
+        },
+        {
+          "text": "Выбор amoCRM",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-recommended"
+        },
+        {
+          "text": "Амма и агенты Новое",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-amma"
+        },
+        {
+          "text": "Чаты и мессенджеры",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-chats-and-messengers"
+        },
+        {
+          "text": "Телефония",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-telephony"
+        },
+        {
+          "text": "Email и SMS рассылки",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-email-and-sms"
+        },
+        {
+          "text": "Интеграция с веб-сайтом",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-website-integrations"
+        },
+        {
+          "text": "Управление задачами",
+          "href": "https://magazinonce.amocrm.ru/amo-market/#category-tasks"
+        }
+      ],
+      "screenshot": "01_Application_Shell/09-amoмаркет.png"
+    },
+    "Настройки": {
+      "url": "https://magazinonce.amocrm.ru/settings/new_version/",
+      "title": "amoCRM: amoМаркет, magazinonce",
+      "text": "© 2026 Все права защищены | Условия использования\nОбратиться за поддержкой\nАккаунт\nАлекс\nВаш номер клиента  \n33423114\nпрофиль\nвыйти\nРабочий стол\nСделки\nimBox\nЗадачи\nAI-агенты\nи боты\nСписки\nПочта\nАналитика\namoМаркет\nНастройки\n2\namo\nМАРКЕТ\nWEB HOOKS\nУстановленные\nВыбор amoCRM\nАмма и агенты\nНовое\nЧаты и мессенджеры\nТелефония\nEmail и SMS рассылки\nИнтеграция с веб-сайтом\nУправление задачами\nРекомендации дня\nMAX\nУстановить бесплатно\nАмма и агенты\nСмотреть все (56)\nWhatsApp от Emfy\n205\nУстановить бесплатно\nTelegram FREE от Emfy\n80\nУстановить бесплатно\nЛокальное время клиента по номеру телефона от Emfy\n120\nУстановить бесплатно\nВиджет-пак «Интерфейс» от ROCKET\n53\nУстановить бесплатно\nMAXeGRAM: мессенджеры MAX, Telegram, WhatsApp, HeadHunter, SMS шлюз на Android, интеграция чатов и выгрузка переписки от Emfy\n248\nВнешняя оплата\nТ-Банк СБП и эквайринг (Тинькофф, оплата картой) от NOVA\n19\nУстановить бесплатно\nViber от Emfy\n47\nУстановить бесплатно\nАвтоматическое распределение сделок от Emfy\n104\nВнешняя оплата\nТочка банк (расчётный счёт, платежи) от NOVA\n29\nВнешняя оплата\nЧаты и мессенджеры\nСмотреть все (538)\nTelegram\nУстановить бесплатно\nGoogle\nУстановить бесплатно\nVK\nУстановить бесплатно\nAvito\nУстановить бесплатно\nViber\nУстановить бесплатно\nWhatsApp от Emfy\n205\nУстановить бесплатно\nTelegram FREE от Emfy\n80\nУстановить бесплатно\nMAX от Emfy\n51\nУстановить бесплатно\nGPT Master: ИИ ассистент, AI помощник, ChatGPT, DeepSeek, YandexGPT (Алиса), GigaChat, Grok, Qwen, Gemini, OpenAI, шаблонизатор, готовые промпты в сделках от Emfy\n47\nУстановить бесплатно\nТелефония\nСмотреть все (263)\nUTel\n13\nУстановить бесплатно\nAsterisk-коннектор Itgrix\n26\nУстановить бесплатно\nСипуни\n1689\nУстановить бесплатно\nUIS: Телефония, текстовые коммуникации и сквозная аналитика\n807\nУстановить бесплатно\nВиртуальная АТС МТС Exolve\n80\nУстановить бесплатно\nТелфин\n124\nУстановить бесплатно\nonlinePBX\n212\nУстановить бесплатно\nДом.ру Бизнес\n48\nУстановить бесплатно\nMango Office\n230\nУстановить бесплатно",
+      "links": [
+        {
+          "text": "Условия использования",
+          "href": "https://www.amocrm.ru/oferta/"
+        },
+        {
+          "text": "Обратиться за поддержкой",
+          "href": "https://magazinonce.amocrm.ru/settings/support/"
+        },
+        {
+          "text": "профиль",
+          "href": "https://magazinonce.amocrm.ru/settings/profile/"
+        },
+        {
+          "text": "выйти",
+          "href": "https://magazinonce.amocrm.ru/?logout=yes"
+        },
+        {
+          "text": "Рабочий стол",
+          "href": "https://magazinonce.amocrm.ru/dashboard/"
+        },
+        {
+          "text": "Сделки",
+          "href": "https://magazinonce.amocrm.ru/leads/"
+        },
+        {
+          "text": "imBox",
+          "href": "https://magazinonce.amocrm.ru/imbox/"
+        },
+        {
+          "text": "Задачи",
+          "href": "https://magazinonce.amocrm.ru/todo/"
+        },
+        {
+          "text": "AI-агенты и боты",
+          "href": "https://magazinonce.amocrm.ru/agents-and-bots/"
+        },
+        {
+          "text": "Списки",
+          "href": "https://magazinonce.amocrm.ru/contacts/"
+        },
+        {
+          "text": "Почта",
+          "href": "https://magazinonce.amocrm.ru/mail/inbox/"
+        },
+        {
+          "text": "Аналитика",
+          "href": "https://magazinonce.amocrm.ru/stats/"
+        },
+        {
+          "text": "amoМаркет",
+          "href": "https://magazinonce.amocrm.ru/amo-market/"
+        },
+        {
+          "text": "Настройки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/"
+        },
+        {
+          "text": "Установленные",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-installed"
+        },
+        {
+          "text": "Выбор amoCRM",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-recommended"
+        },
+        {
+          "text": "Амма и агенты Новое",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-amma"
+        },
+        {
+          "text": "Чаты и мессенджеры",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-chats-and-messengers"
+        },
+        {
+          "text": "Телефония",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-telephony"
+        },
+        {
+          "text": "Email и SMS рассылки",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-email-and-sms"
+        },
+        {
+          "text": "Интеграция с веб-сайтом",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-website-integrations"
+        },
+        {
+          "text": "Управление задачами",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-tasks"
+        },
+        {
+          "text": "Смотреть все (56)",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-amma"
+        },
+        {
+          "text": "Смотреть все (538)",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-chats-and-messengers"
+        },
+        {
+          "text": "Смотреть все (263)",
+          "href": "https://magazinonce.amocrm.ru/settings/new_version/#category-telephony"
+        }
+      ],
+      "screenshot": "01_Application_Shell/10-настройки.png"
+    }
+  }
+}

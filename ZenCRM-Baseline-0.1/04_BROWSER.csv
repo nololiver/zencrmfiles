@@ -1,0 +1,25 @@
+id;area;action;expected;actual;status;screenshot
+BR-01;Auth/Dashboard;Вход admin и открытие /my-day;Сессия и рабочий стол;Вход успешен, рабочий стол открыт, повтор после восстановления Web также успешен;PASS;screenshots/other/dashboard.png
+BR-02;Companies;Создать ООО «Базис» с сайтом email телефоном и тегами;Запись сохранена;Компания 6bb1d690-af81-4897-a584-65a0734fa0db открыта с введёнными данными;PASS;screenshots/companies/company-card.png
+BR-03;Contacts;Создать Иван Базовый и связать с компанией;Контакт и связь сохранены;Контакт f0620e35-9c2f-4935-93a1-5644a1eda860 открыт, связь видна;PASS;screenshots/contacts/contact-card.png
+BR-04;Deals;Создать Тестовый проект Baseline с бюджетом и связями;Сделка сохранена;Сделка 1f403b72-4c6d-4f87-a4aa-14e5127a0c70 открыта с компанией и контактом;PASS;screenshots/deals/deal-card.png
+BR-05;Deals;Сменить этап на Переговоры;Этап и история обновлены;version=2, audit create и move, история показывает переход;PASS;screenshots/deals/deal-stage-negotiations.png
+BR-06;History;Открыть историю сделки;События отображаются;Создание и смена этапа видны, последующие примечания файл и customFields также появились;PASS;screenshots/deals/deal-history.png
+BR-07;Tasks;Создать и завершить задачу Проверить тестовый проект;Статус done и связь со сделкой;status=done, completed_at и entity_id заполнены;PASS;screenshots/tasks/tasks-list.png
+BR-08;Kanban;Открыть канбан после смены этапа;Сделка в Переговоры;Сделка отображается в нужной колонке;PASS;screenshots/deals/deals-kanban.png
+BR-09;Filters;Применить budget >= 100000;Одна запись и итог 150000;Chip активен, одна запись, условие сохранено в URL;PASS;screenshots/filters/deals-budget-filter.png
+BR-10;Views;Сохранить Baseline — крупные сделки и применить;Представление доступно;Представление появилось и применяется к выборке;PASS;screenshots/filters/deals-budget-filter.png
+BR-11;Search;Глобальный поиск Baseline;Найдены сделка и задача;Оба результата отображаются;PASS;screenshots/other/global-search-baseline.png
+BR-12;Export;Экспортировать отфильтрованный список;CSV содержит только нужную сделку;Файл 404 байта содержит одну сделку с правильным бюджетом и этапом;PASS;screenshots/filters/deals-budget-filter.png
+BR-13;Notes;Добавить синтетическое примечание;Примечание сохранено в истории;Текст отображается в timeline;PASS;screenshots/deals/deal-note-file.png
+BR-14;Files;Загрузить synthetic-attachment.txt;Файл сохранён и виден;Файлы 1, 65 Б, событие файла в истории;PASS;screenshots/deals/deal-note-file.png
+BR-15;Custom fields;Создать текстовое Baseline признак;Поле доступно для сделок;Поле отображается в настройках и карточке;PASS;screenshots/other/custom-field-created.png
+BR-16;Custom fields;Сохранить Значение сохранено и перезагрузить;Значение постоянно;После reload textbox содержит значение, история customFields записана;PASS;screenshots/deals/custom-field-persisted.png
+BR-17;Invoices;Создать счёт с позицией 2 x 1000 RUB;Итог 2000 и нулевая оплата;INV-20261215-59F7ACD9, Черновик, 2000 RUB, оплачено 0;PASS;screenshots/other/invoice-created.png
+BR-18;Automations;Сохранить Baseline dry-run;Модаль закрыта, правило в списке;После нажатий модаль оставалась открыта, сохранение не подтверждено;NOT_CONFIRMED;
+BR-19;Automations;Выполнить dry-run;Результат без внешних вызовов;Не запускался;NOT_RUN;
+BR-20;Bulk operations;Выполнить массовую операцию;Изменения применены и проверены;Не запускалось;NOT_RUN;
+BR-21;Import;Загрузить synthetic CSV и проверить preview;Preview и результат проверены;Не запускалось;NOT_RUN;
+BR-22;Documents;Создать шаблон и документ;Файл или запись проверены;Не запускалось;NOT_RUN;
+BR-23;Reports;Открыть и запустить отчёт;Данные и результат проверены;Не запускалось;NOT_RUN;
+BR-24;Forecast;Открыть forecast;Данные проверены;Не запускалось;NOT_RUN;

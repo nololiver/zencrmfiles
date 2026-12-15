@@ -1,0 +1,20 @@
+id;area;check;result;status;evidence;notes
+CHK-01;Database;Prisma migrate deploy в новой zencrm_test;11/11 миграций;PASS;Локальный PostgreSQL 15441 и _prisma_migrations;Рабочая БД не использовалась
+CHK-02;API;TypeScript tsc --noEmit;Ошибок нет;PASS;Фактический запуск пакета 0.1;Без изменений кода
+CHK-03;Web;TypeScript tsc --noEmit параллельно с next build;TS6053: временно отсутствовали .next/types;ENV_RACE;Фактический первый запуск;Повтор после build прошёл
+CHK-04;Web;TypeScript tsc --noEmit после build;Ошибок нет;PASS;Фактический повторный запуск;Гонка устранена последовательным запуском
+CHK-05;API;Jest unit;27/27 suites и 587/587 tests;PASS;140.21 s;Фактический запуск
+CHK-06;API;Jest e2e --runInBand;5/5 suites и 56/56 tests;PASS;123.816 s;Только изолированная БД
+CHK-07;API;Nest build;Успешно;PASS;Фактический запуск;dist не включён в архив
+CHK-08;Web;Первоначальный Next build;Успешно;PASS;Фактический запуск;74 routes в таблице сборки
+CHK-09;Web;Финальный Next build с API_INTERNAL_URL=14041;Успешно;PASS;74.074 s;75 statically generated pages, повторная сборка после рассинхрона окружения
+CHK-10;Web;ESLint JSON;0 errors и 139 warnings;PASS_WITH_WARNINGS;05_LINT.csv;109 unused vars, 14 img, 11 hooks, 5 unused directives
+CHK-11;Export;CSV отфильтрованного списка сделок;404 байта, одна нужная запись;PASS;deals-2026-12-15.csv прочитан фактически;Содержит бюджет 150000 и этап Переговоры
+CHK-12;Web tests;Отдельный test script;Отсутствует в apps/web/package.json;NOT_RUN;apps/web/package.json;Не добавлялся
+CHK-13;Browser;Массовые операции;Не запускались;NOT_RUN;04_BROWSER.csv;Не подтверждено
+CHK-14;Browser;Импорт;Не запускался;NOT_RUN;04_BROWSER.csv;Не подтверждено
+CHK-15;Browser;Документы;Не запускались;NOT_RUN;04_BROWSER.csv;Не подтверждено
+CHK-16;Browser;Отчёты и forecast;Не запускались;NOT_RUN;04_BROWSER.csv;Не подтверждено
+CHK-17;Browser;Dry-run автоматизации;Не запускался;NOT_RUN;04_BROWSER.csv;Сохранение правила также не подтверждено
+CHK-18;Integrations;Реальные внешние провайдеры;Не подключались;NOT_APPLICABLE;Ограничение пакета;Никаких внешних вызовов
+CHK-19;Previous reports;Результаты предыдущих отчётов;Не использовались как доказательства;EXCLUDED;Все PASS выше относятся к фактическим запускам;Предыдущие отчёты не подменяли результаты

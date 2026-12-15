@@ -1,0 +1,110 @@
+[
+  {
+    "title": "imBox — пустой список бесед",
+    "file": "01-imbox-list.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Открыть раздел imBox через основную навигацию",
+    "state": "captured",
+    "description": "Список показывает «Всего: 0» и пустое состояние «Бесед не найдено». Видны поиск или фильтр, кнопка дополнительного меню и пустая правая область разговора.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — дополнительное меню",
+    "file": "02-imbox-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Нажать кнопку «…» рядом со счётчиком бесед",
+    "state": "captured",
+    "description": "Меню содержит «Отключить звук», «Массовые действия», блок сортировки «Сначала новые», а также пункты «Неотвеченные» и «Избранные».",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — поиск и панель фильтров",
+    "file": "03-imbox-search-filter.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Нажать поле «Поиск или фильтр»",
+    "state": "captured",
+    "description": "Видны presets «Открытые беседы», «Требует ответа», «Где я ответственный», «Где я подписан» и «Избранные»; поля номера беседы, периода, воронок и этапов, статуса, избранного, отвеченности, ответственного, участников, автора последнего сообщения и тегов.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — выбор статуса беседы",
+    "file": "04-imbox-status-options.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "В панели фильтров открыть селектор статуса «Открытые»",
+    "state": "captured",
+    "description": "Раскрытый селектор показывает «Снять выделение», выбранное значение «Открытые» и вариант «Закрытые».",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — фильтр ответственного",
+    "file": "05-imbox-responsible-options.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "В панели фильтров открыть поле «Ответственный за сделку»",
+    "state": "captured",
+    "description": "Список выбора содержит отдел продаж с действием «Весь отдел» и пользователя «Алекс». Значение не выбиралось и фильтр не применялся.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — фильтр участников",
+    "file": "06-imbox-participants-options.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "В панели фильтров открыть поле «Участники»",
+    "state": "captured",
+    "description": "Список выбора содержит отдел продаж с действием «Выбрать» и пользователя «Алекс». Значение не выбиралось и фильтр не применялся.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "imBox — пустой результат фильтра «Избранные»",
+    "file": "07-imbox-favorites-empty.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/?status[]=opened&is_starred[]=1&preset=y",
+    "trigger": "Перейти по URL ссылки preset «Избранные» из панели фильтров",
+    "state": "captured",
+    "description": "Для избранных открытых бесед сохраняется пустое состояние «Всего: 0» и «Бесед не найдено».",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "Каналы и подключение каналов imBox",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Проверить список, дополнительное меню и все поля панели фильтров",
+    "state": "blocked",
+    "description": "В пустом imBox нет карточек каналов и подсказки подключения; в доступных меню и фильтрах отдельный селектор каналов отсутствует. Проверить канал внутри беседы невозможно, поскольку список пуст.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "Открытие беседы и лента сообщений",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Попытаться выбрать беседу в списке",
+    "state": "blocked",
+    "description": "В аккаунте на момент съёмки «Всего: 0» и «Бесед не найдено», поэтому открыть разговор и зафиксировать сообщения невозможно.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "Composer сообщения imBox",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Проверить правую область разговора",
+    "state": "blocked",
+    "description": "Composer на пустой странице не отрисован; без доступной беседы открыть его невозможно. Сообщения не отправлялись.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "Шаблоны сообщений imBox",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Проверить доступность шаблонов в области разговора",
+    "state": "blocked",
+    "description": "На доступном экране нет шаблонов сообщений: composer и элементы открытой беседы отсутствуют из-за пустого списка бесед.",
+    "source": "amoCRM /imbox/"
+  },
+  {
+    "title": "Участники и связи внутри беседы",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Проверить доступность карточки открытой беседы",
+    "state": "blocked",
+    "description": "Фильтр участников доступен и снят отдельно, но управление участниками и связями внутри беседы недоступно: в списке нет ни одной беседы для открытия.",
+    "source": "amoCRM /imbox/"
+  }
+]

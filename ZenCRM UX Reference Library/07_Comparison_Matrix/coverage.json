@@ -1,0 +1,243 @@
+{
+  "screenshots": 374,
+  "documents": 415,
+  "referenceImages": 34,
+  "indexedItems": 852,
+  "visualItems": 403,
+  "states": {
+    "screen": 298,
+    "menu": 17,
+    "filter": 20,
+    "modal": 16,
+    "tab": 4,
+    "empty": 5,
+    "blocked": 31,
+    "partial-loading": 1,
+    "documentation-only": 449,
+    "error": 1,
+    "redirect": 10
+  },
+  "sections": {
+    "01_amoCRM/01_Application_Shell": {
+      "screenshots": 11,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 11,
+      "states": {
+        "screen": 10,
+        "menu": 1
+      }
+    },
+    "01_amoCRM/02_Dashboard": {
+      "screenshots": 13,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 13,
+      "states": {
+        "screen": 13
+      }
+    },
+    "01_amoCRM/03_Deals": {
+      "screenshots": 29,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 29,
+      "states": {
+        "screen": 7,
+        "filter": 14,
+        "menu": 4,
+        "modal": 4
+      }
+    },
+    "01_amoCRM/04_Deal_Card": {
+      "screenshots": 21,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 21,
+      "states": {
+        "tab": 3,
+        "screen": 11,
+        "menu": 4,
+        "filter": 1,
+        "modal": 2
+      }
+    },
+    "01_amoCRM/05_Companies": {
+      "screenshots": 6,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 11,
+      "states": {
+        "empty": 1,
+        "filter": 1,
+        "screen": 2,
+        "menu": 1,
+        "modal": 1,
+        "blocked": 5
+      }
+    },
+    "01_amoCRM/06_Contacts": {
+      "screenshots": 28,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 29,
+      "states": {
+        "screen": 13,
+        "filter": 3,
+        "menu": 4,
+        "modal": 6,
+        "tab": 1,
+        "empty": 1,
+        "blocked": 1
+      }
+    },
+    "01_amoCRM/07_Tasks": {
+      "screenshots": 19,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 26,
+      "states": {
+        "empty": 2,
+        "menu": 3,
+        "screen": 11,
+        "filter": 1,
+        "modal": 2,
+        "blocked": 7
+      }
+    },
+    "01_amoCRM/08_Communications": {
+      "screenshots": 7,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 12,
+      "states": {
+        "screen": 7,
+        "blocked": 5
+      }
+    },
+    "01_amoCRM/09_Email": {
+      "screenshots": 9,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 14,
+      "states": {
+        "screen": 9,
+        "blocked": 5
+      }
+    },
+    "01_amoCRM/10_Analytics": {
+      "screenshots": 21,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 21,
+      "states": {
+        "screen": 19,
+        "blocked": 1,
+        "partial-loading": 1
+      }
+    },
+    "01_amoCRM/11_Settings": {
+      "screenshots": 42,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 42,
+      "states": {
+        "screen": 41,
+        "blocked": 1
+      }
+    },
+    "01_amoCRM/12_Automation": {
+      "screenshots": 3,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 9,
+      "states": {
+        "screen": 3,
+        "blocked": 6
+      }
+    },
+    "01_amoCRM/13_Files": {
+      "screenshots": 3,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 3,
+      "states": {
+        "screen": 3
+      }
+    },
+    "01_amoCRM/14_Other": {
+      "screenshots": 16,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 16,
+      "states": {
+        "screen": 16
+      }
+    },
+    "01_amoCRM/documentation": {
+      "screenshots": 0,
+      "referenceImages": 0,
+      "documents": 286,
+      "entries": 286,
+      "states": {
+        "documentation-only": 286
+      }
+    },
+    "02_Bitrix24": {
+      "screenshots": 0,
+      "referenceImages": 34,
+      "documents": 12,
+      "entries": 46,
+      "states": {
+        "documentation-only": 46
+      }
+    },
+    "03_Other_CRM": {
+      "screenshots": 0,
+      "referenceImages": 0,
+      "documents": 18,
+      "entries": 18,
+      "states": {
+        "documentation-only": 18
+      }
+    },
+    "04_UI_Libraries": {
+      "screenshots": 0,
+      "referenceImages": 0,
+      "documents": 98,
+      "entries": 98,
+      "states": {
+        "documentation-only": 98
+      }
+    },
+    "05_Current_ZenCRM": {
+      "screenshots": 85,
+      "referenceImages": 0,
+      "documents": 1,
+      "entries": 86,
+      "states": {
+        "screen": 77,
+        "modal": 1,
+        "error": 1,
+        "empty": 1,
+        "redirect": 5,
+        "documentation-only": 1
+      }
+    },
+    "06_ZenCRM_Prototypes": {
+      "screenshots": 61,
+      "referenceImages": 0,
+      "documents": 0,
+      "entries": 61,
+      "states": {
+        "screen": 56,
+        "redirect": 5
+      }
+    }
+  },
+  "missingFiles": [],
+  "missingDocuments": [],
+  "invalidIndexes": [],
+  "unindexedScreenshots": [],
+  "emptySections": []
+}

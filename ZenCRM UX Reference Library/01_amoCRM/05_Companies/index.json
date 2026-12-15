@@ -1,0 +1,113 @@
+{
+  "source": "https://magazinonce.amocrm.ru/",
+  "capturedAt": "2026-12-15T00:03:01.731Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "readOnly": true,
+  "screenshots": [
+    {
+      "title": "Список компаний — пустое состояние",
+      "file": "01-companies-list-empty.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "trigger": "Списки → Компании",
+      "state": "empty",
+      "description": "Пустой список компаний с колонками, счётчиком и действием добавления.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр компаний",
+      "file": "02-companies-filter.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "trigger": "Поле «Поиск и фильтр»",
+      "state": "filter-open",
+      "description": "Раскрытая панель с пресетами, полями фильтра и тегами. Нижние действия фильтра в кадр не входят.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр компаний — период",
+      "file": "03-companies-filter-date.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "trigger": "В открытом фильтре: «За все время»",
+      "state": "dropdown-open",
+      "description": "Открытый выбор периода; значение не изменялось.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Меню списка компаний",
+      "file": "04-companies-more.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "trigger": "Кнопка «Ещё»",
+      "state": "menu-open",
+      "description": "Контекстное меню списка компаний.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая компания — форма",
+      "file": "06-company-new-form.png",
+      "url": "https://magazinonce.amocrm.ru/companies/add/",
+      "trigger": "Добавить компанию",
+      "state": "form-new",
+      "description": "Незаполненная форма компании с основными полями и хронологией; сохранение не выполнялось.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая компания — тип телефона",
+      "file": "07-company-new-phone-type.png",
+      "url": "https://magazinonce.amocrm.ru/companies/add/",
+      "trigger": "В форме: «Раб. тел.»",
+      "state": "dropdown-open",
+      "description": "Открытый список типов телефона без выбора значения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "company-card",
+      "title": "Карточка компании и связанные сделки",
+      "status": "blocked",
+      "reason": "В аккаунте 0 компаний; создавать запись для демонстрации запрещено.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "company-bulk-actions",
+      "title": "Массовые действия компаний",
+      "status": "blocked",
+      "reason": "В списке нет строк, которые можно выделить без создания компании.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "company-filled-list",
+      "title": "Заполненный список компаний",
+      "status": "blocked",
+      "reason": "В аккаунте отсутствуют компании.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "company-table-settings",
+      "title": "Настройки таблицы компаний",
+      "status": "blocked",
+      "reason": "В меню «Ещё» пустого списка компаний пункт «Настройки таблицы» отсутствует.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "company-duplicates",
+      "title": "Поиск дублей компаний",
+      "status": "blocked",
+      "reason": "В меню «Ещё» пустого списка пункт «Поиск дублей» отсутствует; в аккаунте нет компаний для сравнения.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    }
+  ]
+}

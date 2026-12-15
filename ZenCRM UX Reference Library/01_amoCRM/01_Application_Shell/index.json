@@ -1,0 +1,101 @@
+[
+  {
+    "title": "Рабочий стол",
+    "file": "01-рабочий-стол.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514",
+    "trigger": "Боковая навигация → Рабочий стол",
+    "state": "screen",
+    "description": "Корневой раздел «Рабочий стол» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Сделки",
+    "file": "02-сделки.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Боковая навигация → Сделки",
+    "state": "screen",
+    "description": "Корневой раздел «Сделки» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "imBox",
+    "file": "03-imbox.png",
+    "url": "https://magazinonce.amocrm.ru/imbox/",
+    "trigger": "Боковая навигация → imBox",
+    "state": "screen",
+    "description": "Корневой раздел «imBox» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Задачи",
+    "file": "04-задачи.png",
+    "url": "https://magazinonce.amocrm.ru/todo/calendar/month/?skip_filter=Y&useFilter=y&sel=180084098",
+    "trigger": "Боковая навигация → Задачи",
+    "state": "screen",
+    "description": "Корневой раздел «Задачи» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "AI-агенты и боты",
+    "file": "05-ai-агенты-и-боты.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "Боковая навигация → AI-агенты и боты",
+    "state": "screen",
+    "description": "Корневой раздел «AI-агенты и боты» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Списки",
+    "file": "06-списки.png",
+    "url": "https://magazinonce.amocrm.ru/contacts/list/companies/?skip_filter=Y",
+    "trigger": "Боковая навигация → Списки",
+    "state": "screen",
+    "description": "Корневой раздел «Списки» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Почта",
+    "file": "07-почта.png",
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Боковая навигация → Почта",
+    "state": "screen",
+    "description": "Корневой раздел «Почта» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика",
+    "file": "08-аналитика.png",
+    "url": "https://magazinonce.amocrm.ru/events/list/",
+    "trigger": "Боковая навигация → Аналитика",
+    "state": "screen",
+    "description": "Корневой раздел «Аналитика» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет",
+    "file": "09-amoмаркет.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/",
+    "trigger": "Боковая навигация → amoМаркет",
+    "state": "screen",
+    "description": "Корневой раздел «amoМаркет» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Настройки",
+    "file": "10-настройки.png",
+    "url": "https://magazinonce.amocrm.ru/settings/new_version/",
+    "trigger": "Боковая навигация → Настройки",
+    "state": "screen",
+    "description": "Корневой раздел «Настройки» и связанная навигация AmoCRM.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню аккаунта и выбор темы",
+    "file": "11-account-menu.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514",
+    "trigger": "Боковая навигация → Аккаунт",
+    "state": "menu",
+    "description": "Раскрытое меню аккаунта: профиль, номер клиента, выход, варианты темы auto/light/dark и панель поддержки. Тема не переключалась, выход не выполнялся. Viewport 1280×720, PNG 2000×1125 при DPR 2.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

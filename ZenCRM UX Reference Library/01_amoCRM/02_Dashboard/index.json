@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Рабочий стол — неделя, все менеджеры",
+    "file": "01-overview-week-all.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&period=week&pipeline_id=11615514",
+    "trigger": "Главное меню → Рабочий стол",
+    "state": "Период «Неделя»; «Все»; воронка magazinonce",
+    "description": "Полный рабочий стол: числовые карточки, сделки по менеджерам, пустые источники и цели, онлайн, последние файлы, прогноз, звонки, сообщения и NPS.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — сегодня",
+    "file": "02-period-today.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&pipeline_id=11615514&period=day",
+    "trigger": "Панель периодов → Сегодня",
+    "state": "Период «Сегодня»; «Все»",
+    "description": "Верхние карточки и графики рабочего стола после переключения на период «Сегодня».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — вчера",
+    "file": "03-period-yesterday.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&pipeline_id=11615514&period=yesterday",
+    "trigger": "Панель периодов → Вчера",
+    "state": "Период «Вчера»; «Все»",
+    "description": "Верхние карточки и графики рабочего стола после переключения на период «Вчера».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — месяц",
+    "file": "04-period-month.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&pipeline_id=11615514&period=month",
+    "trigger": "Панель периодов → Месяц",
+    "state": "Период «Месяц»; «Все»",
+    "description": "Верхние карточки и графики рабочего стола после переключения на период «Месяц».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — выбор произвольного периода",
+    "file": "05-custom-period.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=all&pipeline_id=11615514&period=month",
+    "trigger": "Панель периодов → кнопка даты",
+    "state": "Открыт контрол произвольного периода",
+    "description": "Календарь или поля выбора дат рабочего стола; значения не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — мои показатели",
+    "file": "06-filter-my.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?period=month&pipeline_id=11615514&sel=my",
+    "trigger": "Фильтр менеджеров → Мои",
+    "state": "Период «Месяц»; «Мои»",
+    "description": "Рабочий стол с показателями текущего пользователя.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — выбор менеджера",
+    "file": "07-manager-selector.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=my&period=month&pipeline_id=11615514",
+    "trigger": "Стрелка рядом с фильтром «Мои»",
+    "state": "Открыт список пользователей",
+    "description": "Список доступных менеджеров для фильтрации рабочего стола; выбор не изменялся.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — текущая воронка",
+    "file": "08-pipeline-selector.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=my&period=month&pipeline_id=11615514",
+    "trigger": "Название текущей воронки magazinonce",
+    "state": "Период «Месяц»; «Мои»; отдельный список воронок не открылся",
+    "description": "В заголовке отображается текущая воронка magazinonce. После нажатия выпадающий выбор воронки не появился.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — настройка виджетов и названий",
+    "file": "09-widget-settings.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=my&period=month&pipeline_id=11615514",
+    "trigger": "Рабочий стол → Настроить",
+    "state": "Режим редактирования без изменений",
+    "description": "Поля названия аккаунта и каждого виджета, тема и фон; кнопки «Отмена» и неактивная кнопка «Сохранить». Настройки не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — панель событий",
+    "file": "10-events-panel.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=my&period=month&pipeline_id=11615514",
+    "trigger": "Кнопка «События»",
+    "state": "Открыта панель событий",
+    "description": "Реальные события создания сделки и контакта и изменения названия сделки, с автором, датой и ссылками на объекты.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Ссылка карточки — сделки без задач",
+    "file": "11-linked-leads-without-tasks.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?sel=leads_without_tasks&filter%5Btasks%5D%5B0%5D=no_tasks&filter%5Bmain_user%5D%5B0%5D=14551786&useFilter=y",
+    "trigger": "Карточка «Сделок без задач» → значение 1",
+    "state": "Список сделок с фильтром «без задач»",
+    "description": "Реальный переход из карточки Dashboard к списку сделок с применённым фильтром.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Ссылка карточки — сделки менеджера",
+    "file": "12-linked-manager-leads.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?filter%5Bfilter_date_switch%5D=in-work&filter%5Bmain_user%5D%5B0%5D=14551786",
+    "trigger": "Карточка «Сделки по менеджерам» → Алекс / 1 сделка",
+    "state": "Список сделок с фильтром по менеджеру",
+    "description": "Реальный переход из графика менеджера к связанному списку сделок.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Рабочий стол — нижние виджеты и пустые состояния",
+    "file": "13-lower-widgets-empty-states.png",
+    "url": "https://magazinonce.amocrm.ru/dashboard/?sel=my&period=month&pipeline_id=11615514",
+    "trigger": "Прокрутка рабочего стола вниз",
+    "state": "Период «Месяц»; «Мои»",
+    "description": "Последние файлы, прогноз продаж, звонки, примечания, успешные сделки, беседы, NPS и сообщения; нулевые значения и -/- показаны как в аккаунте.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

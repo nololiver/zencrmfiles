@@ -1,0 +1,140 @@
+﻿file;line;column;rule;severity;classification;message
+src/app/(app)/automations/executions/page.tsx;13;21;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'EXEC_STATUS_LABEL' is defined but never used.
+src/app/(app)/automations/rules/page.tsx;6;38;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'StatusBadge' is defined but never used.
+src/app/(app)/automations/rules/page.tsx;22;9;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'router' is assigned a value but never used.
+src/app/(app)/automations/scenarios/[id]/page.tsx;17;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SCENARIO_STATUS_LABEL' is defined but never used.
+src/app/(app)/integrations/page.tsx;8;27;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Integration' is defined but never used.
+src/app/(app)/layout.tsx;156;24;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;The ref value 'mobileNavTrigger.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'mobileNavTrigger.current' to a variable inside the effect, and use that variable in the cleanup function.
+src/app/(app)/leads/page.tsx;19;9;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'router' is assigned a value but never used.
+src/app/(app)/settings/pipelines/page.tsx;69;7;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'EMPTY_SETTINGS' is assigned a value but never used.
+src/app/(app)/settings/pipelines/page.tsx;236;6;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useEffect has a missing dependency: 'targets'. Either include it or remove the dependency array.
+src/app/(app)/settings/pipelines/page.tsx;553;6;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useMemo has a missing dependency: 'subjects'. Either include it or remove the dependency array.
+src/app/(app)/tasks/[id]/page.tsx;7;38;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Task' is defined but never used.
+src/app/(app)/tasks/[id]/page.tsx;12;33;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'TASK_STATUS_LABEL' is defined but never used.
+src/app/(app)/tasks/page.tsx;3;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useMutation' is defined but never used.
+src/app/(app)/tasks/page.tsx;4;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'CalendarDays' is defined but never used.
+src/app/(app)/tasks/page.tsx;4;107;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Settings2' is defined but never used.
+src/app/(app)/tasks/page.tsx;9;35;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'TaskAppearance' is defined but never used.
+src/app/(app)/tasks/page.tsx;10;51;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Task' is defined but never used.
+src/app/(app)/tasks/page.tsx;14;56;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'TASK_STATUS_LABEL' is defined but never used.
+src/components/AnimatedList.tsx;578;40;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/BubbleMenu.tsx;187;41;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/CardSwap.tsx;284;11;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/Carousel.tsx;262;17;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/ChromaGrid.tsx;276;17;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/ChromaGrid.tsx;277;17;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/CodeSlots.tsx;137;5;unused-disable-directive;warning;Неиспользуемая директива ESLint;Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps').
+src/components/FuseButton.tsx;174;5;unused-disable-directive;warning;Неиспользуемая директива ESLint;Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps').
+src/components/FuseButton.tsx;188;5;unused-disable-directive;warning;Неиспользуемая директива ESLint;Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps').
+src/components/MagicBento.tsx;1168;29;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/Masonry.tsx;1016;15;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/Masonry.tsx;1087;13;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/Masonry.tsx;1102;13;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/PillNav.tsx;808;43;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/Stack.tsx;211;44;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/StaggeredMenu.tsx;437;11;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/SwipeToast.tsx;181;5;unused-disable-directive;warning;Неиспользуемая директива ESLint;Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps').
+src/components/SwipeToast.tsx;194;5;unused-disable-directive;warning;Неиспользуемая директива ESLint;Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps').
+src/components/TiltedCard.tsx;599;13;@next/next/no-img-element;warning;Оптимизация изображений Next.js;Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element
+src/components/analytics-rfm.tsx;14;7;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SEGMENT_LABEL' is assigned a value but never used.
+src/components/analytics-sales-plans.tsx;120;9;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;The 'options' logical expression could make the dependencies of useEffect Hook (at line 130) change on every render. To fix this, wrap the initialization of 'options' in its own useMemo() Hook.
+src/components/automation.tsx;4;8;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Link' is defined but never used.
+src/components/automation.tsx;5;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useRouter' is defined but never used.
+src/components/automation.tsx;6;21;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useMemo' is defined but never used.
+src/components/automation.tsx;8;17;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'activateRule' is defined but never used.
+src/components/automation.tsx;8;48;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'archiveVersion' is defined but never used.
+src/components/automation.tsx;9;66;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'AutomationStep' is defined but never used.
+src/components/automation.tsx;11;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'deactivateRule' is defined but never used.
+src/components/automation.tsx;11;19;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'deleteConstant' is defined but never used.
+src/components/automation.tsx;11;35;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'deleteRule' is defined but never used.
+src/components/automation.tsx;11;47;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'deleteScenario' is defined but never used.
+src/components/automation.tsx;11;63;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'deleteScript' is defined but never used.
+src/components/automation.tsx;12;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'dryRunScenario' is defined but never used.
+src/components/automation.tsx;12;38;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'getConstant' is defined but never used.
+src/components/automation.tsx;14;16;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'publishVersion' is defined but never used.
+src/components/automation.tsx;14;32;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'retryStep' is defined but never used.
+src/components/automation.tsx;14;43;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'rollbackVersion' is defined but never used.
+src/components/automation.tsx;14;60;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'runRule' is defined but never used.
+src/components/automation.tsx;14;69;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'runScenario' is defined but never used.
+src/components/automation.tsx;15;26;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'ScriptRun' is defined but never used.
+src/components/automation.tsx;15;37;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'startScriptRun' is defined but never used.
+src/components/automation.tsx;19;8;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'UpdateScenarioDto' is defined but never used.
+src/components/automation.tsx;21;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'api' is defined but never used.
+src/components/automation.tsx;21;15;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'can' is defined but never used.
+src/components/automation.tsx;21;20;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Page' is defined but never used.
+src/components/automation.tsx;21;26;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'qs' is defined but never used.
+src/components/automation.tsx;22;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useAuth' is defined but never used.
+src/components/automation.tsx;24;27;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Pager' is defined but never used.
+src/components/automation.tsx;24;34;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SearchInput' is defined but never used.
+src/components/commerce-customers.tsx;10;52;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'CustomerDetail' is defined but never used.
+src/components/commerce-customers.tsx;12;19;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'fmtMoney' is defined but never used.
+src/components/commerce-customers.tsx;63;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'confirm' is assigned a value but never used.
+src/components/commerce-deal-products.tsx;9;20;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Modal' is defined but never used.
+src/components/commerce-deal-products.tsx;9;27;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SearchInput' is defined but never used.
+src/components/commerce-deal-products.tsx;10;36;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useConfirm' is defined but never used.
+src/components/commerce-deal-products.tsx;15;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'user' is assigned a value but never used.
+src/components/commerce-deal-products.tsx;21;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'pickerOpen' is assigned a value but never used.
+src/components/commerce-deal-products.tsx;21;22;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'setPickerOpen' is assigned a value but never used.
+src/components/commerce-invoices.tsx;16;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'ConfirmModal' is defined but never used.
+src/components/commerce-invoices.tsx;402;48;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'currency' is defined but never used.
+src/components/commerce-subscriptions.tsx;11;47;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'UserSelect' is defined but never used.
+src/components/commerce-subscriptions.tsx;23;22;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'setCustomerId' is assigned a value but never used.
+src/components/commerce-subscriptions.tsx;40;9;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'del' is assigned a value but never used.
+src/components/contact-list.tsx;72;9;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'applyView' is assigned a value but never used.
+src/components/contact-workspace.tsx;61;53;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useEffect has a missing dependency: 'restore'. Either include it or remove the dependency array.
+src/components/custom-fields.tsx;73;22;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'field' is defined but never used.
+src/components/data-operations.tsx;4;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useMutation' is defined but never used.
+src/components/data-operations.tsx;4;33;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useQueryClient' is defined but never used.
+src/components/data-operations.tsx;13;37;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'DataOperation' is defined but never used.
+src/components/data-operations.tsx;13;52;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'MergeOperation' is defined but never used.
+src/components/data-operations.tsx;14;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'DataQualityIssue' is defined but never used.
+src/components/data-operations.tsx;14;21;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'QualityKind' is defined but never used.
+src/components/data-operations.tsx;14;66;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Pipeline' is defined but never used.
+src/components/data-operations.tsx;17;42;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'resolveDataQualityIssue' is defined but never used.
+src/components/data-operations.tsx;82;32;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'onDone' is defined but never used.
+src/components/data-operations.tsx;130;6;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useEffect has missing dependencies: 'reset' and 'step'. Either include them or remove the dependency array.
+src/components/deal-filters.tsx;73;41;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useEffect has a missing dependency: 'value'. Either include it or remove the dependency array. If 'setDraft' needs the current value of 'value', you can also switch to useReducer instead of useState and read 'value' in the reducer.
+src/components/distribution.tsx;8;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useDistributionRules' is defined but never used.
+src/components/distribution.tsx;11;27;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'UserSelect' is defined but never used.
+src/components/documents.tsx;108;9;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'qc' is assigned a value but never used.
+src/components/documents.tsx;109;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'confirm' is assigned a value but never used.
+src/components/documents.tsx;472;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'user' is assigned a value but never used.
+src/components/documents.tsx;507;14;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'e' is defined but never used.
+src/components/files-page.tsx;4;65;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Search' is defined but never used.
+src/components/integrations-inbound.tsx;5;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'ErrorBox' is defined but never used.
+src/components/integrations-webhooks.tsx;8;24;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'WebhookDelivery' is defined but never used.
+src/components/integrations.tsx;4;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useMutation' is defined but never used.
+src/components/integrations.tsx;4;23;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useQueryClient' is defined but never used.
+src/components/integrations.tsx;5;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'api' is defined but never used.
+src/components/leads.tsx;4;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useMutation' is defined but never used.
+src/components/leads.tsx;4;33;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'useQueryClient' is defined but never used.
+src/components/leads.tsx;6;15;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'can' is defined but never used.
+src/components/leads.tsx;8;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'fmtDate' is defined but never used.
+src/components/leads.tsx;14;27;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Ref' is defined but never used.
+src/components/offline-sync.tsx;221;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'initialPull' is assigned a value but never used.
+src/components/record-timeline.tsx;11;24;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'fmtDate' is defined but never used.
+src/components/security-account-settings.tsx;30;35;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'onClose' is defined but never used.
+src/components/security-account-settings.tsx;83;11;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'user' is assigned a value but never used.
+src/components/security-api-tokens.tsx;6;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'api' is defined but never used.
+src/components/security-entity-links.tsx;5;20;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Modal' is defined but never used.
+src/components/security-entity-links.tsx;13;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'EntityLink' is defined but never used.
+src/components/security-entity-links.tsx;14;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'EntityMember' is defined but never used.
+src/components/security-entity-links.tsx;25;37;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'value' is defined but never used.
+src/components/security-groups.tsx;6;20;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'Page' is defined but never used.
+src/components/security-groups.tsx;14;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'removeUserGroupMember' is defined but never used.
+src/components/security-groups.tsx;18;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'UserGroupMember' is defined but never used.
+src/components/security-ip-whitelist.tsx;6;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'api' is defined but never used.
+src/components/security-ip-whitelist.tsx;12;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'IpWhitelistRule' is defined but never used.
+src/components/security-permission-overrides.tsx;108;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'userId' is defined but never used.
+src/components/security-rules-events.tsx;6;10;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'api' is defined but never used.
+src/components/security-rules-events.tsx;16;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SecurityEvent' is defined but never used.
+src/components/security-rules-events.tsx;17;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SecurityEventSeverity' is defined but never used.
+src/components/security-rules-events.tsx;18;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'SecurityEventStatus' is defined but never used.
+src/components/security-stage-access.tsx;13;3;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'StageAccessRule' is defined but never used.
+src/components/settings-home.tsx;33;6;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useEffect has a missing dependency: 'form'. Either include it or remove the dependency array.
+src/components/tasks.tsx;7;15;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'ApiError' is defined but never used.
+src/components/tasks.tsx;9;33;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'fmtDate' is defined but never used.
+src/components/tasks.tsx;9;42;@typescript-eslint/no-unused-vars;warning;Неиспользуемый код;'splitList' is defined but never used.
+src/components/toast.tsx;24;6;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;React Hook useCallback has an unnecessary dependency: 'remove'. Either exclude it or remove the dependency array.
+src/components/ui.tsx;83;48;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;The ref value 'modalId.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'modalId.current' to a variable inside the effect, and use that variable in the cleanup function.
+src/components/ui.tsx;86;61;react-hooks/exhaustive-deps;warning;React hooks: зависимости или cleanup;The ref value 'previousFocus.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'previousFocus.current' to a variable inside the effect, and use that variable in the cleanup function.

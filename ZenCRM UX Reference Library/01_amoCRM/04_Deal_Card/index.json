@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Карточка сделки: Основное",
+    "file": "04_Deal_Card/01-card-main.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Воронка → «Оптовая продажа электроники»",
+    "state": "tab-main",
+    "description": "Основные поля сделки, контакт, пустые поля компании, выбор этапа, timeline и поле чата.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Карточка сделки: Статистика",
+    "file": "04_Deal_Card/02-statistics.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293?tab_id=statistic",
+    "trigger": "Карточка сделки → вкладка «Статистика»",
+    "state": "tab-statistics",
+    "description": "Источник, дни в работе, коммуникации, задачи, примечания и сводка заполненных меток.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Карточка сделки: Файлы",
+    "file": "04_Deal_Card/03-files.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293?tab_id=files",
+    "trigger": "Карточка сделки → вкладка «Файлы»",
+    "state": "tab-files-empty",
+    "description": "Пустая вкладка файлов с действием загрузки; загрузка не вызывалась.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Настройка свойств полей и групп",
+    "file": "04_Deal_Card/04-field-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → Настроить",
+    "state": "settings-open",
+    "description": "Группы «Основное», «Статистика», «Файлы», поля сделки, контактов и компаний.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню карточки сделки",
+    "file": "04_Deal_Card/05-card-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → многоточие рядом с названием",
+    "state": "menu-open",
+    "description": "Печать, управление тегами, экспорт в Excel и удаление; пункты меню не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню настроек timeline",
+    "file": "04_Deal_Card/06-timeline-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → многоточие в правом верхнем углу timeline",
+    "state": "menu-open",
+    "description": "Миллисекунды, плашки бесед и группировка закреплённых примечаний; настройки не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Развёрнутая группа событий timeline",
+    "file": "04_Deal_Card/07-timeline-expanded.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → «Развернуть» у группы создания",
+    "state": "timeline-group-expanded",
+    "description": "Отдельные события создания сделки, контакта и изменения названия.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Поле тегов сделки",
+    "file": "04_Deal_Card/08-tags-editor.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → «#Тегировать»",
+    "state": "tags-editor-open",
+    "description": "Пустое поле ввода тегов; теги не добавлялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Выбор этапа сделки",
+    "file": "04_Deal_Card/09-stage-select.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка сделки → текущий этап «Заявка получена»",
+    "state": "stage-menu-open",
+    "description": "Список всех этапов и финальных статусов; выбор не выполнялся, этап записи не изменялся.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню связанного контакта",
+    "file": "04_Deal_Card/10-contact-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Основное → многоточие рядом с контактом",
+    "state": "contact-menu-open",
+    "description": "Переход в карточку, копирование имени и открепление; действия не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Поле внутреннего чата",
+    "file": "04_Deal_Card/11-chat-focused.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → поле «Чат для всех»",
+    "state": "chat-editor-focused",
+    "description": "Развёрнутый пустой редактор внутреннего чата с отменой и неактивной отправкой.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Получатели внутреннего чата",
+    "file": "04_Deal_Card/12-chat-recipients.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Поле чата → получатель",
+    "state": "chat-recipients-open",
+    "description": "Раскрытый список получателей Businessbot и Salesbot; сообщение не вводилось и не отправлялось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр событий timeline",
+    "file": "04_Deal_Card/13-timeline-filter.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → «Поиск и фильтр»",
+    "state": "timeline-filter-open",
+    "description": "Пресеты событий, чаты, связанные объекты и раскрытый список типов событий; «Сохранить» не нажималось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Метки систем статистики",
+    "file": "04_Deal_Card/14-statistics-labels.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293?tab_id=statistic",
+    "trigger": "Карточка → Статистика → «Показать»",
+    "state": "statistics-labels-expanded",
+    "description": "Развёрнутый список незаполненных рекламных и статистических полей.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Добавление пользовательского поля",
+    "file": "04_Deal_Card/15-add-custom-field.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка → Настроить → Добавить поле",
+    "state": "custom-field-form-open",
+    "description": "Пустая форма типа и названия поля, API и обязательности по этапам; «Сохранить» не нажималось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Добавление группы полей",
+    "file": "04_Deal_Card/16-add-group.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Карточка → Настроить → плюс рядом с группами",
+    "state": "add-group-modal-open",
+    "description": "Модальное окно новой вкладки/группы с названием; «Добавить» не нажималось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Поля компании в карточке",
+    "file": "04_Deal_Card/17-company-fields.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Основное → «Добавить компанию»",
+    "state": "company-fields-open-unsaved",
+    "description": "Пустые поля названия, телефона, email, web и адреса компании; компания не создавалась.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Причины отказа сделки",
+    "file": "04_Deal_Card/18-loss-reasons.png",
+    "url": "https://magazinonce.amocrm.ru/leads/add/?pipeline_id=11615514",
+    "trigger": "Несохранённая новая сделка → этап «Закрыто и не реализовано»",
+    "state": "loss-reasons-open-unsaved",
+    "description": "Список причин: без причины, слишком дорого, пропала потребность, не устроили условия, выбрали других; форма не сохранялась.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Участники сделки",
+    "file": "04_Deal_Card/19-participants.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → «Участники: 0»",
+    "state": "participants-open",
+    "description": "Контекстная панель участников и подписки; участники не добавлялись и не удалялись. Часть панели перекрыта промо-уведомлением аккаунта.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Форма примечания",
+    "file": "04_Deal_Card/20-note-form.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → Чат → Примечание",
+    "state": "note-editor-open",
+    "description": "Пустая форма примечания без ввода и отправки текста.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Форма новой задачи",
+    "file": "04_Deal_Card/21-task-form.png",
+    "url": "https://magazinonce.amocrm.ru/leads/detail/36286293",
+    "trigger": "Timeline → Чат → Задача",
+    "state": "task-editor-open-unsaved",
+    "description": "Пустая форма задачи в timeline; текст, срок и исполнитель не сохранялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

@@ -1,0 +1,86 @@
+﻿route,source,screenshots
+/,apps/web/src/app/page.tsx,
+/analytics,apps/web/src/app/(app)/analytics/page.tsx,05_Current_ZenCRM/38-route-analytics.png
+/analytics/calls,apps/web/src/app/(app)/analytics/calls/page.tsx,05_Current_ZenCRM/39-route-analytics-calls.png
+/analytics/forecast,apps/web/src/app/(app)/analytics/forecast/page.tsx,05_Current_ZenCRM/27-analytics-forecast.png
+/analytics/marketing,apps/web/src/app/(app)/analytics/marketing/page.tsx,05_Current_ZenCRM/40-route-analytics-marketing.png
+/analytics/report-definitions,apps/web/src/app/(app)/analytics/report-definitions/page.tsx,05_Current_ZenCRM/41-route-analytics-report-definitions.png
+/analytics/reports,apps/web/src/app/(app)/analytics/reports/page.tsx,05_Current_ZenCRM/26-analytics-sales.png
+/analytics/rfm,apps/web/src/app/(app)/analytics/rfm/page.tsx,05_Current_ZenCRM/42-route-analytics-rfm.png
+/analytics/sales-plans,apps/web/src/app/(app)/analytics/sales-plans/page.tsx,05_Current_ZenCRM/43-route-analytics-sales-plans.png
+/analytics/scoring,apps/web/src/app/(app)/analytics/scoring/page.tsx,05_Current_ZenCRM/44-route-analytics-scoring.png
+/automations,apps/web/src/app/(app)/automations/page.tsx,
+/automations/constants,apps/web/src/app/(app)/automations/constants/page.tsx,05_Current_ZenCRM/46-route-automations-constants.png
+/automations/executions,apps/web/src/app/(app)/automations/executions/page.tsx,05_Current_ZenCRM/47-route-automations-executions.png
+/automations/executions/[id],apps/web/src/app/(app)/automations/executions/[id]/page.tsx,
+/automations/rules,apps/web/src/app/(app)/automations/rules/page.tsx,05_Current_ZenCRM/38-route-automations.png
+/automations/rules/[id],apps/web/src/app/(app)/automations/rules/[id]/page.tsx,
+/automations/scenarios,apps/web/src/app/(app)/automations/scenarios/page.tsx,05_Current_ZenCRM/39-route-automations-scenarios.png
+/automations/scenarios/[id],apps/web/src/app/(app)/automations/scenarios/[id]/page.tsx,
+/automations/scripts,apps/web/src/app/(app)/automations/scripts/page.tsx,05_Current_ZenCRM/40-route-automations-scripts.png
+/change-password,apps/web/src/app/change-password/page.tsx,
+/commerce,apps/web/src/app/(app)/commerce/page.tsx,
+/commerce/catalogs,apps/web/src/app/(app)/commerce/catalogs/page.tsx,05_Current_ZenCRM/42-route-commerce-catalogs.png; 05_Current_ZenCRM/39-route-commerce.png
+/commerce/deal-products,apps/web/src/app/(app)/commerce/deal-products/page.tsx,05_Current_ZenCRM/43-route-commerce-deal-products.png
+/communications,apps/web/src/app/(app)/communications/page.tsx,05_Current_ZenCRM/20-communications.png
+/communications/[id],apps/web/src/app/(app)/communications/[id]/page.tsx,05_Current_ZenCRM/22-calls.png; 05_Current_ZenCRM/23-mail-incoming.png; 05_Current_ZenCRM/25-mail-accounts.png; 05_Current_ZenCRM/44-route-communications-sla.png; 05_Current_ZenCRM/45-route-communications-templates.png
+/communications/calls,apps/web/src/app/(app)/communications/calls/page.tsx,05_Current_ZenCRM/22-calls.png
+/communications/mailbox,apps/web/src/app/(app)/communications/mailbox/page.tsx,05_Current_ZenCRM/23-mail-incoming.png; 05_Current_ZenCRM/25-mail-accounts.png
+/communications/mailbox/[id],apps/web/src/app/(app)/communications/mailbox/[id]/page.tsx,
+/communications/sla,apps/web/src/app/(app)/communications/sla/page.tsx,05_Current_ZenCRM/44-route-communications-sla.png
+/communications/templates,apps/web/src/app/(app)/communications/templates/page.tsx,05_Current_ZenCRM/45-route-communications-templates.png
+/companies,apps/web/src/app/(app)/companies/page.tsx,05_Current_ZenCRM/15-companies.png
+/companies/[id],apps/web/src/app/(app)/companies/[id]/page.tsx,05_Current_ZenCRM/16-company-card.png
+/contacts,apps/web/src/app/(app)/contacts/page.tsx,05_Current_ZenCRM/13-contacts.png
+/contacts/[id],apps/web/src/app/(app)/contacts/[id]/page.tsx,05_Current_ZenCRM/14-contact-card.png
+/customers,apps/web/src/app/(app)/customers/page.tsx,05_Current_ZenCRM/46-route-customers.png; 05_Current_ZenCRM/42-route-purchases.png
+/customers/[id],apps/web/src/app/(app)/customers/[id]/page.tsx,
+/data-operations,apps/web/src/app/(app)/data-operations/page.tsx,
+/data-operations/data-quality,apps/web/src/app/(app)/data-operations/data-quality/page.tsx,05_Current_ZenCRM/48-route-data-operations-data-quality.png
+/data-operations/duplicates,apps/web/src/app/(app)/data-operations/duplicates/page.tsx,05_Current_ZenCRM/32-duplicates.png
+/data-operations/import,apps/web/src/app/(app)/data-operations/import/page.tsx,05_Current_ZenCRM/49-route-data-operations-import.png; 05_Current_ZenCRM/40-route-data-operations.png
+/data-operations/operations,apps/web/src/app/(app)/data-operations/operations/page.tsx,05_Current_ZenCRM/50-route-data-operations-operations.png
+/deals,apps/web/src/app/(app)/deals/page.tsx,05_Current_ZenCRM/05-deals-kanban.png; 05_Current_ZenCRM/06-deals-filters.png; 05_Current_ZenCRM/37-mobile-deals.png
+/deals/[id],apps/web/src/app/(app)/deals/[id]/page.tsx,05_Current_ZenCRM/07-deals-list.png; 05_Current_ZenCRM/08-deals-advanced-filter.png; 05_Current_ZenCRM/09-deal-overview.png; 05_Current_ZenCRM/10-deal-statistics.png; 05_Current_ZenCRM/11-deal-files.png; 05_Current_ZenCRM/12-deal-communications.png
+/deals/list,apps/web/src/app/(app)/deals/list/page.tsx,05_Current_ZenCRM/07-deals-list.png; 05_Current_ZenCRM/08-deals-advanced-filter.png
+/distribution,apps/web/src/app/(app)/distribution/page.tsx,05_Current_ZenCRM/51-route-distribution.png
+/documents,apps/web/src/app/(app)/documents/page.tsx,05_Current_ZenCRM/52-route-documents.png
+/events/list,apps/web/src/app/(app)/events/list/page.tsx,05_Current_ZenCRM/53-route-events-list.png
+/files,apps/web/src/app/(app)/files/page.tsx,05_Current_ZenCRM/34-files.png
+/integrations,apps/web/src/app/(app)/integrations/page.tsx,05_Current_ZenCRM/54-route-integrations.png
+/integrations/deliveries,apps/web/src/app/(app)/integrations/deliveries/page.tsx,05_Current_ZenCRM/55-route-integrations-deliveries.png
+/integrations/inbound,apps/web/src/app/(app)/integrations/inbound/page.tsx,05_Current_ZenCRM/56-route-integrations-inbound.png
+/integrations/webhooks,apps/web/src/app/(app)/integrations/webhooks/page.tsx,05_Current_ZenCRM/57-route-integrations-webhooks.png
+/invoices,apps/web/src/app/(app)/invoices/page.tsx,05_Current_ZenCRM/58-route-invoices.png; 05_Current_ZenCRM/41-route-payment-links.png
+/invoices/[id],apps/web/src/app/(app)/invoices/[id]/page.tsx,
+/leads,apps/web/src/app/(app)/leads/page.tsx,05_Current_ZenCRM/59-route-leads.png
+/leads/[id],apps/web/src/app/(app)/leads/[id]/page.tsx,
+/login,apps/web/src/app/login/page.tsx,05_Current_ZenCRM/00-login.png
+/my-day,apps/web/src/app/(app)/my-day/page.tsx,05_Current_ZenCRM/01-shell.png; 05_Current_ZenCRM/02-dashboard-widgets.png; 05_Current_ZenCRM/03-global-search-wide.png; 05_Current_ZenCRM/04-global-search-inline.png; 05_Current_ZenCRM/35-mobile-dashboard.png; 05_Current_ZenCRM/36-mobile-shell.png
+/offline,apps/web/src/app/(app)/offline/page.tsx,
+/payment-links,apps/web/src/app/(app)/payment-links/page.tsx,
+/public/invoices/[token],apps/web/src/app/public/invoices/[token]/page.tsx,
+/purchases,apps/web/src/app/(app)/purchases/page.tsx,
+/reports,apps/web/src/app/(app)/reports/page.tsx,05_Current_ZenCRM/62-route-reports.png
+/reports/schedules,apps/web/src/app/(app)/reports/schedules/page.tsx,05_Current_ZenCRM/63-route-reports-schedules.png
+/reports/widgets,apps/web/src/app/(app)/reports/widgets/page.tsx,05_Current_ZenCRM/74-route-reports-widgets.png
+/security,apps/web/src/app/(app)/security/page.tsx,05_Current_ZenCRM/75-route-security.png
+/security/account-settings,apps/web/src/app/(app)/security/account-settings/page.tsx,05_Current_ZenCRM/76-route-security-account-settings.png
+/security/api-tokens,apps/web/src/app/(app)/security/api-tokens/page.tsx,05_Current_ZenCRM/77-route-security-api-tokens.png
+/security/entity-links,apps/web/src/app/(app)/security/entity-links/page.tsx,05_Current_ZenCRM/78-route-security-entity-links.png
+/security/field-permissions,apps/web/src/app/(app)/security/field-permissions/page.tsx,05_Current_ZenCRM/79-route-security-field-permissions.png
+/security/groups,apps/web/src/app/(app)/security/groups/page.tsx,05_Current_ZenCRM/80-route-security-groups.png
+/security/ip-whitelist,apps/web/src/app/(app)/security/ip-whitelist/page.tsx,05_Current_ZenCRM/81-route-security-ip-whitelist.png
+/security/permission-overrides,apps/web/src/app/(app)/security/permission-overrides/page.tsx,05_Current_ZenCRM/82-route-security-permission-overrides.png
+/security/rules-events,apps/web/src/app/(app)/security/rules-events/page.tsx,05_Current_ZenCRM/83-route-security-rules-events.png
+/security/stage-access,apps/web/src/app/(app)/security/stage-access/page.tsx,05_Current_ZenCRM/64-route-security-stage-access.png
+/settings,apps/web/src/app/(app)/settings/page.tsx,05_Current_ZenCRM/43-route-settings.png
+/settings/departments,apps/web/src/app/(app)/settings/departments/page.tsx,05_Current_ZenCRM/44-route-settings-departments.png
+/settings/fields,apps/web/src/app/(app)/settings/fields/page.tsx,05_Current_ZenCRM/29-settings-fields.png
+/settings/pipelines,apps/web/src/app/(app)/settings/pipelines/page.tsx,05_Current_ZenCRM/28-settings-pipelines.png
+/settings/roles,apps/web/src/app/(app)/settings/roles/page.tsx,05_Current_ZenCRM/31-settings-roles.png
+/settings/users,apps/web/src/app/(app)/settings/users/page.tsx,05_Current_ZenCRM/30-settings-users.png
+/subscriptions,apps/web/src/app/(app)/subscriptions/page.tsx,05_Current_ZenCRM/45-route-subscriptions.png
+/tasks,apps/web/src/app/(app)/tasks/page.tsx,05_Current_ZenCRM/17-tasks-list.png; 05_Current_ZenCRM/18-tasks-calendar.png
+/tasks/[id],apps/web/src/app/(app)/tasks/[id]/page.tsx,05_Current_ZenCRM/19-task-card.png
+/ui-lab,apps/web/src/app/(app)/ui-lab/page.tsx,05_Current_ZenCRM/46-route-ui-lab.png

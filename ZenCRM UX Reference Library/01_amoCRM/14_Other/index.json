@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Меню аккаунта",
+    "file": "01-account-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Левая панель → Аккаунт",
+    "state": "Меню аккаунта открыто",
+    "description": "Имя пользователя, номер клиента, профиль и выход из аккаунта.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Панель уведомлений аккаунта",
+    "file": "02-notifications-panel.png",
+    "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y&useFilter=y&sel=180084098",
+    "trigger": "Левая панель → колокольчик",
+    "state": "Панель уведомлений после нажатия; отдельные уведомления не открывались",
+    "description": "Фактический список или состояние центра уведомлений без отметки прочитанным и переходов по событиям.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Профиль аккаунта",
+    "file": "03-profile.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Меню аккаунта → профиль",
+    "state": "Просмотр профиля без изменений",
+    "description": "Фактические поля профиля, вкладки и настройки пользователя; сохранение не выполнялось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Профиль — настройки уведомлений",
+    "file": "04-profile-notifications.png",
+    "url": "https://magazinonce.amocrm.ru/settings/profile/",
+    "trigger": "Профиль → блок «Настройки уведомлений»",
+    "state": "Только просмотр; переключатели не изменялись",
+    "description": "Типы уведомлений и каналы «Основные», Email, мобильные и браузер; значения чекбоксов не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Настройки — доступные разделы",
+    "file": "05-settings.png",
+    "url": "https://magazinonce.amocrm.ru/settings/new_version/",
+    "trigger": "Главное меню → Настройки",
+    "state": "Только просмотр меню настроек",
+    "description": "Меню настроек и презентация обновления «Весна 2026». Видимые ссылки импорта и экспорта на этом экране не обнаружены; платёжный раздел не открывался.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "AI-агенты и боты — обзор",
+    "file": "09-ai-agents-bots.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "Главное меню → AI-агенты и боты",
+    "state": "Только просмотр; агенты и боты не запускались",
+    "description": "Карточки Аммы и внешних агентов со статусом «Скоро», недоступная статистика токенов и таблица ботов с записью «Бот для NPS» и нулевыми запусками. Создание, импорт и запуск не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — главная",
+    "file": "11-amomarket.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/",
+    "trigger": "Главное меню → amoМаркет",
+    "state": "Каталог без подключений",
+    "description": "Категории и карточки интеграций amoМаркета; кнопки установки и оплаты не нажимались.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — установленные",
+    "file": "12-amomarket-installed.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-installed",
+    "trigger": "amoМаркет → Установленные",
+    "state": "Выбрана категория «Установленные»; без подключений",
+    "description": "Пустая область категории «Установленные» по видимой ссылке #category-installed; карточки и установленные интеграции на экране отсутствуют.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — выбор amoCRM",
+    "file": "13-amomarket-recommended.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-recommended",
+    "trigger": "amoМаркет → Выбор amoCRM",
+    "state": "Выбрана категория «Выбор amoCRM»; без подключений",
+    "description": "Фактические карточки и состояние категории «Выбор amoCRM» по видимой ссылке #category-recommended; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — Амма и агенты",
+    "file": "14-amomarket-amma.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-amma",
+    "trigger": "amoМаркет → Амма и агенты",
+    "state": "Выбрана категория «Амма и агенты»; без подключений",
+    "description": "Фактические карточки и состояние категории «Амма и агенты» по видимой ссылке #category-amma; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — чаты и мессенджеры",
+    "file": "15-amomarket-chats.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-chats-and-messengers",
+    "trigger": "amoМаркет → Чаты и мессенджеры",
+    "state": "Выбрана категория «Чаты и мессенджеры»; без подключений",
+    "description": "Фактические карточки и состояние категории «Чаты и мессенджеры» по видимой ссылке #category-chats-and-messengers; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — телефония",
+    "file": "16-amomarket-telephony.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-telephony",
+    "trigger": "amoМаркет → Телефония",
+    "state": "Выбрана категория «Телефония»; без подключений",
+    "description": "Фактические карточки и состояние категории «Телефония» по видимой ссылке #category-telephony; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — Email и SMS рассылки",
+    "file": "17-amomarket-email-sms.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-email-and-sms",
+    "trigger": "amoМаркет → Email и SMS рассылки",
+    "state": "Выбрана категория «Email и SMS рассылки»; без подключений",
+    "description": "Фактические карточки и состояние категории «Email и SMS рассылки» по видимой ссылке #category-email-and-sms; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — интеграция с веб-сайтом",
+    "file": "18-amomarket-website.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-website-integrations",
+    "trigger": "amoМаркет → Интеграция с веб-сайтом",
+    "state": "Выбрана категория «Интеграция с веб-сайтом»; без подключений",
+    "description": "Фактические карточки и состояние категории «Интеграция с веб-сайтом» по видимой ссылке #category-website-integrations; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — управление задачами",
+    "file": "19-amomarket-tasks.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/#category-tasks",
+    "trigger": "amoМаркет → Управление задачами",
+    "state": "Выбрана категория «Управление задачами»; без подключений",
+    "description": "Фактические карточки и состояние категории «Управление задачами» по видимой ссылке #category-tasks; установка и подключение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "amoМаркет — Web Hooks",
+    "file": "20-amomarket-webhooks.png",
+    "url": "https://magazinonce.amocrm.ru/amo-market/",
+    "trigger": "amoМаркет → WEB HOOKS",
+    "state": "Только просмотр; webhooks не создавались",
+    "description": "Фактический экран Web Hooks из amoМаркета; добавление, подключение и сохранение не выполнялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

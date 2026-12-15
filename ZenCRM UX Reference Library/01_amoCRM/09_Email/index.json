@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Почта — Все входящие",
+    "file": "01-mail-all-incoming.png",
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Открыть раздел «Почта»",
+    "state": "captured",
+    "description": "Пустая таблица входящих с колонками «От кого», «Сделка, тема и сообщение», «Дата» и сообщением «К сожалению, писем не найдено». Кнопка «Написать» неактивна.",
+    "source": "amoCRM /mail/inbox/"
+  },
+  {
+    "title": "Почта — боковое меню папок",
+    "file": "02-mail-folders-menu.png",
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Нажать заголовок «Все входящие» со стрелкой",
+    "state": "captured",
+    "description": "Боковая панель «Почта» содержит «Все входящие», «Исходящие», «Удалённые» и закреплённую внизу кнопку «Добавить почту».",
+    "source": "amoCRM /mail/inbox/"
+  },
+  {
+    "title": "Почта — поиск и фильтры",
+    "file": "03-mail-search-filter.png",
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Нажать поле «Поиск и фильтр»",
+    "state": "captured",
+    "description": "Видны presets всех, непрочитанных, прочитанных, автообработанных писем и писем со сделками или без; фильтры ящика, отправителя, темы, сделки, даты, воронок и этапов, прочитанности, автообработки, сделок и вложений.",
+    "source": "amoCRM /mail/inbox/"
+  },
+  {
+    "title": "Почта — Исходящие",
+    "file": "04-mail-outgoing.png",
+    "url": "https://magazinonce.amocrm.ru/mail/sent/",
+    "trigger": "Перейти по URL ссылки «Исходящие» из бокового меню папок",
+    "state": "captured",
+    "description": "Пустая таблица исходящих с колонками «Кому», «Сделка, тема и сообщение», «Дата» и сообщением «К сожалению, писем не найдено».",
+    "source": "amoCRM /mail/sent/"
+  },
+  {
+    "title": "Почта — Удалённые",
+    "file": "05-mail-deleted.png",
+    "url": "https://magazinonce.amocrm.ru/mail/deleted/",
+    "trigger": "Перейти по URL ссылки «Удалённые» из бокового меню папок",
+    "state": "captured",
+    "description": "Пустая таблица удалённых писем с сообщением «К сожалению, писем не найдено». Виден системный toast о новом входе, не связанный с содержимым папки.",
+    "source": "amoCRM /mail/deleted/"
+  },
+  {
+    "title": "Почта — общие настройки",
+    "file": "06-mail-settings.png",
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Открыть URL кнопки «Настройки» на странице почты",
+    "state": "captured",
+    "description": "Пустой блок подключённых ящиков с «Добавить почту», специальные ящики amoCRM, шаблоны писем, список исключений из цепочек и пустой редактор подписи.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Почта — начальный шаг добавления ящика",
+    "file": "08-mail-add-account.png",
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Нажать «Добавить почту»",
+    "state": "captured",
+    "description": "Модальное окно «Подключить почтовый ящик» с пустым полем email, подсказкой о назначении ящика и неактивной кнопкой «Продолжить». Адрес не вводился.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Почта — форма нового шаблона",
+    "file": "10-mail-template-form.png",
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Нажать «Добавить шаблон»",
+    "state": "captured",
+    "description": "Форма с названием, темой, текстом, вложениями, переменными контакта и профиля и опцией HTML-разметки. Шаблон не заполнялся и не сохранялся.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Почта — список исключений и редактор подписи",
+    "file": "11-mail-signature-editor.png",
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Прокрутить настройки к блокам «Список исключений» и «Подписи»",
+    "state": "captured",
+    "description": "Поле добавления адреса в исключения, кнопка «Новая подпись», пустой WYSIWYG-редактор с форматированием, выбор пользователя и неактивная кнопка «Создать». Изменения не сохранялись.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Просмотр письма и переписки",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Проверить входящие, исходящие и удалённые на наличие писем для открытия",
+    "state": "blocked",
+    "description": "Во всех трёх папках отображается «К сожалению, писем не найдено»; открыть письмо, цепочку, вложения и связи невозможно.",
+    "source": "amoCRM /mail/"
+  },
+  {
+    "title": "Создание нового письма",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/mail/inbox/",
+    "trigger": "Проверить кнопку «Написать» и список подключённых ящиков",
+    "state": "blocked",
+    "description": "Кнопка «Написать» имеет отключённое состояние, а подключённые ящики отсутствуют. Форма отправки не открывалась и письма не отправлялись.",
+    "source": "amoCRM /mail/inbox/"
+  },
+  {
+    "title": "Выбор провайдера и параметры подключения",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Открыть начальный шаг «Подключить почтовый ящик»",
+    "state": "blocked",
+    "description": "Первый шаг требует ввести email; пока поле пустое, «Продолжить» неактивно. По условию только чтение адрес и настройки провайдера не вводились, поэтому последующие экраны не открывались. Начальная форма сохранена в 08-mail-add-account.png.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Настройки подключённого ящика",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Проверить блок «Подключённые ящики»",
+    "state": "blocked",
+    "description": "Список подключённых ящиков пуст и содержит только кнопку «Добавить почту»; открыть форму существующего ящика невозможно. Ящики не подключались.",
+    "source": "amoCRM /mail/settings/"
+  },
+  {
+    "title": "Правила обработки почты",
+    "file": null,
+    "url": "https://magazinonce.amocrm.ru/mail/settings/",
+    "trigger": "Проверить доступную страницу настроек почты и блоки ящиков",
+    "state": "blocked",
+    "description": "На доступной странице настроек отсутствует раздел правил; подключённых ящиков также нет, поэтому формы правил ящика не отображаются. Для их появления ничего не подключалось и не сохранялось.",
+    "source": "amoCRM /mail/settings/"
+  }
+]

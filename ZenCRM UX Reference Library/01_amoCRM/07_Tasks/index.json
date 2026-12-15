@@ -1,0 +1,259 @@
+{
+  "source": "https://magazinonce.amocrm.ru/",
+  "capturedAt": "2026-12-15T00:03:01.771Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "readOnly": true,
+  "screenshots": [
+    {
+      "title": "Задачи — лента, пустое состояние",
+      "file": "01-tasks-line-empty.png",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "trigger": "Задачи → значок ленты",
+      "state": "empty",
+      "description": "Лента с пустыми группами задач на сегодня и завтра.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Лента задач — меню «Ещё»",
+      "file": "02-tasks-line-more.png",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "trigger": "Кнопка «Ещё»",
+      "state": "menu-open",
+      "description": "Типы задач, экспорт, внешний вид карточки и автообновление.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Задачи — внешний вид карточки",
+      "file": "03-tasks-card-appearance.png",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "trigger": "Ещё → Внешний вид карточки",
+      "state": "settings-open",
+      "description": "Настройки отображения карточки задачи; применение не выполнялось.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Внешний вид карточки — выбор поля",
+      "file": "03b-tasks-appearance-dropdown.png",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "trigger": "Ещё → Внешний вид карточки → первое поле",
+      "state": "dropdown-open",
+      "description": "Открытый список полей карточки задачи без изменения и сохранения настроек.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Управление типами задач",
+      "file": "05-task-types.png",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "trigger": "Ещё → Управление типами задач",
+      "state": "settings-open",
+      "description": "Список штатных типов задач без добавления, редактирования и сохранения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Задачи — список, пустое состояние",
+      "file": "06-tasks-list-empty.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "Задачи → значок списка",
+      "state": "empty",
+      "description": "Пустая таблица задач с колонками срока, ответственного, объекта, типа, текста и результата.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр задач",
+      "file": "07-tasks-filter.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "Поле «Фильтр»",
+      "state": "filter-open",
+      "description": "Пресеты и параметры фильтрации задач без применения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр задач — период",
+      "file": "08-tasks-filter-date.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "В фильтре: выбор периода",
+      "state": "dropdown-open",
+      "description": "Открытый выбор периода без изменения значения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Список задач — меню «Ещё»",
+      "file": "09-tasks-list-more.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "Кнопка «Ещё»",
+      "state": "menu-open",
+      "description": "Управление типами, печать и экспорт списка задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Задачи — День",
+      "file": "10-tasks-day-empty.png",
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/day/?skip_filter=Y",
+      "trigger": "Переключатель «День»",
+      "state": "day-empty",
+      "description": "Календарное представление «День» без задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Задачи — Неделя",
+      "file": "11-tasks-week-empty.png",
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/week/?skip_filter=Y",
+      "trigger": "Переключатель «Неделя»",
+      "state": "week-empty",
+      "description": "Календарное представление «Неделя» без задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Задачи — Месяц",
+      "file": "12-tasks-month-empty.png",
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/month/?skip_filter=Y",
+      "trigger": "Переключатель «Месяц»",
+      "state": "month-empty",
+      "description": "Календарное представление «Месяц» без задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Календарь задач — меню «Ещё»",
+      "file": "13-tasks-calendar-more.png",
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/month/?skip_filter=Y",
+      "trigger": "В месячном календаре: «Ещё»",
+      "state": "menu-open",
+      "description": "Меню календарного представления задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача — форма",
+      "file": "14-task-new-form.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "Добавить задачу",
+      "state": "form-new",
+      "description": "Быстрая форма: связь, срок, исполнитель, текст и тип; «Поставить» не нажималось.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача — тип",
+      "file": "15-task-new-type.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "В форме: «Связаться»",
+      "state": "dropdown-open",
+      "description": "Открытый выбор типа задачи без выбора другого значения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача — срок",
+      "file": "16-task-new-deadline.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "В форме: дата исполнения",
+      "state": "dropdown-open",
+      "description": "Открытые пресеты срока, дата и время без изменения значения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача — исполнитель",
+      "file": "17-task-new-responsible.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "В форме: «Алекс»",
+      "state": "dropdown-open",
+      "description": "Открытый выбор исполнителя без изменения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача — выбор связанного объекта",
+      "file": "18-task-new-related-suggest.png",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "trigger": "В поле связи введено «Иван»",
+      "state": "suggest-open",
+      "description": "Подсказки существующих контактов и сделок; объект не выбран, форма не сохранена.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новая задача из календарного слота",
+      "file": "19-task-calendar-slot.png",
+      "url": "https://magazinonce.amocrm.ru/todo/calendar/week/?skip_filter=Y",
+      "trigger": "Клик по свободному слоту недельного календаря",
+      "state": "calendar-slot-form",
+      "description": "Форма, открытая из свободного календарного слота; задача не создавалась.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "task-edit",
+      "title": "Редактирование существующей задачи",
+      "status": "blocked",
+      "reason": "В аккаунте 0 задач; создавать задачу для съёмки запрещено.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-result",
+      "title": "Результат выполнения задачи",
+      "status": "blocked",
+      "reason": "Недоступно без существующей или выполненной задачи; формы не сохранялись.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-observers",
+      "title": "Наблюдатели задачи",
+      "status": "blocked",
+      "reason": "В доступной быстрой форме новой задачи поле наблюдателей не отображается; расширенная форма редактирования недоступна без записи.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-filled-views",
+      "title": "Заполненные лента, список и календарь",
+      "status": "blocked",
+      "reason": "В аккаунте отсутствуют задачи.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-card",
+      "title": "Карточка существующей задачи",
+      "status": "blocked",
+      "reason": "В аккаунте 0 задач; доступна только несохранённая форма новой задачи.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-table-settings",
+      "title": "Настройки таблицы задач",
+      "status": "blocked",
+      "reason": "В меню списка доступны типы задач, печать и экспорт; отдельный пункт настройки таблицы не предлагается. Настройки внешнего вида карточки сняты в ленте.",
+      "url": "https://magazinonce.amocrm.ru/todo/list/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    },
+    {
+      "id": "task-auto-update-submenu",
+      "title": "Подменю автообновления задач",
+      "status": "blocked",
+      "reason": "Пункт «Автообновление» показывает только текущее состояние и не открывает отдельное подменю. Ошибочный PNG, совпадавший с меню «Ещё», удалён; переключатель не изменялся.",
+      "url": "https://magazinonce.amocrm.ru/todo/line/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    }
+  ]
+}

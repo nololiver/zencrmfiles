@@ -1,0 +1,2907 @@
+{
+  "source": "https://www.amocrm.ru/support",
+  "scope": "Official public documentation, not account screenshots.",
+  "summary": {
+    "source": "https://www.amocrm.ru/support",
+    "support_links_discovered": 390,
+    "articles_discovered": 286,
+    "downloaded": 286,
+    "failed": 0,
+    "categories": [
+      "account",
+      "amma-ai",
+      "amoai",
+      "analytics",
+      "buy",
+      "communications",
+      "contacts_company",
+      "customers",
+      "desktop",
+      "digitalpipeline",
+      "email",
+      "export",
+      "field",
+      "forms",
+      "free_user",
+      "import",
+      "incoming_leads",
+      "leads",
+      "lists",
+      "mobile_apps",
+      "operday",
+      "profile_notifications",
+      "search",
+      "security",
+      "starting_work",
+      "superfield",
+      "tags",
+      "tasks",
+      "user",
+      "vaultfile",
+      "widgets"
+    ],
+    "excluded": "Скрипты сайта и платёжные операции не выполняются; статьи /support/buy сохраняются как публичная документация."
+  },
+  "items": [
+    {
+      "title": "Могу ли я создать два аккаунта?",
+      "file": "account/account2.md",
+      "url": "https://www.amocrm.ru/support/account/account2/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/account2/",
+      "format": "markdown"
+    },
+    {
+      "title": "Что делать, если потерян администраторский доступ или администратор уволился?",
+      "file": "account/admin.md",
+      "url": "https://www.amocrm.ru/support/account/admin/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/admin/",
+      "format": "markdown"
+    },
+    {
+      "title": "Возможны ли другие языки интерфейса?",
+      "file": "account/language.md",
+      "url": "https://www.amocrm.ru/support/account/language/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/language/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как поставить CRM на локальный сервер?",
+      "file": "account/local.md",
+      "url": "https://www.amocrm.ru/support/account/local/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/local/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как загрузить фотографию в профиле?",
+      "file": "account/photo_profile.md",
+      "url": "https://www.amocrm.ru/support/account/photo_profile/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/photo_profile/",
+      "format": "markdown"
+    },
+    {
+      "title": "Почему я не вижу кнопку Настройки?",
+      "file": "account/settings.md",
+      "url": "https://www.amocrm.ru/support/account/settings/",
+      "trigger": "Официальная база знаний AmoCRM → account",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/account/settings/",
+      "format": "markdown"
+    },
+    {
+      "title": "Amma AI",
+      "file": "amma-ai/amma-ai.md",
+      "url": "https://www.amocrm.ru/support/amma-ai/amma-ai/",
+      "trigger": "Официальная база знаний AmoCRM → amma-ai",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/amma-ai/amma-ai/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сделки требующие внимания",
+      "file": "amma-ai/require-attention.md",
+      "url": "https://www.amocrm.ru/support/amma-ai/require-attention/",
+      "trigger": "Официальная база знаний AmoCRM → amma-ai",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/amma-ai/require-attention/",
+      "format": "markdown"
+    },
+    {
+      "title": "AI-агент",
+      "file": "amoai/ai_agent.md",
+      "url": "https://www.amocrm.ru/support/amoai/ai_agent/",
+      "trigger": "Официальная база знаний AmoCRM → amoai",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/amoai/ai_agent/",
+      "format": "markdown"
+    },
+    {
+      "title": "amoAI: Обзор",
+      "file": "amoai/amoai_review.md",
+      "url": "https://www.amocrm.ru/support/amoai/amoai_review/",
+      "trigger": "Официальная база знаний AmoCRM → amoai",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/amoai/amoai_review/",
+      "format": "markdown"
+    },
+    {
+      "title": "amoAI: Настройки и ограничения",
+      "file": "amoai/amoai_settings.md",
+      "url": "https://www.amocrm.ru/support/amoai/amoai_settings/",
+      "trigger": "Официальная база знаний AmoCRM → amoai",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/amoai/amoai_settings/",
+      "format": "markdown"
+    },
+    {
+      "title": "Звонки",
+      "file": "analytics/analyst_calls.md",
+      "url": "https://www.amocrm.ru/support/analytics/analyst_calls/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/analyst_calls/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сводный отчет",
+      "file": "analytics/consolidated_report.md",
+      "url": "https://www.amocrm.ru/support/analytics/consolidated_report/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/consolidated_report/",
+      "format": "markdown"
+    },
+    {
+      "title": "Отчет по сотрудникам",
+      "file": "analytics/employee_report.md",
+      "url": "https://www.amocrm.ru/support/analytics/employee_report/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/employee_report/",
+      "format": "markdown"
+    },
+    {
+      "title": "Фильтры в Аналитике",
+      "file": "analytics/filters_in_analytics.md",
+      "url": "https://www.amocrm.ru/support/analytics/filters_in_analytics/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/filters_in_analytics/",
+      "format": "markdown"
+    },
+    {
+      "title": "Список событий",
+      "file": "analytics/list_events.md",
+      "url": "https://www.amocrm.ru/support/analytics/list_events/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/list_events/",
+      "format": "markdown"
+    },
+    {
+      "title": "Цели",
+      "file": "analytics/objectives.md",
+      "url": "https://www.amocrm.ru/support/analytics/objectives/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/objectives/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по аналитике?",
+      "file": "analytics/questions_about_analysis.md",
+      "url": "https://www.amocrm.ru/support/analytics/questions_about_analysis/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/questions_about_analysis/",
+      "format": "markdown"
+    },
+    {
+      "title": "Анализ продаж",
+      "file": "analytics/sales_analysis.md",
+      "url": "https://www.amocrm.ru/support/analytics/sales_analysis/",
+      "trigger": "Официальная база знаний AmoCRM → analytics",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/analytics/sales_analysis/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка опции “Супер-поля” без продления подписки",
+      "file": "buy/add_sf_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/add_sf_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/add_sf_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как заключить договор?",
+      "file": "buy/agreement.md",
+      "url": "https://www.amocrm.ru/support/buy/agreement/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/agreement/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка пакета “API Фильтрация” без продления подписки",
+      "file": "buy/api_filter_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/api_filter_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/api_filter_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка пакета “Лимиты на API” без продления подписки",
+      "file": "buy/api_limits_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/api_limits_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/api_limits_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Смена тарифного плана",
+      "file": "buy/change_tariff.md",
+      "url": "https://www.amocrm.ru/support/buy/change_tariff/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/change_tariff/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ошибка в заказе",
+      "file": "buy/error.md",
+      "url": "https://www.amocrm.ru/support/buy/error/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/error/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка пакета “Файловое пространство” без продления подписки",
+      "file": "buy/files_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/files_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/files_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка пакета Лимиты+ без продления подписки",
+      "file": "buy/limits_plus_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/limits_plus_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/limits_plus_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ошибка в заказе",
+      "file": "buy/order.md",
+      "url": "https://www.amocrm.ru/support/buy/order/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/order/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупить лицензию на пользователя",
+      "file": "buy/payment.md",
+      "url": "https://www.amocrm.ru/support/buy/payment/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/payment/",
+      "format": "markdown"
+    },
+    {
+      "title": "Покупка подписки",
+      "file": "buy/purchase.md",
+      "url": "https://www.amocrm.ru/support/buy/purchase/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/purchase/",
+      "format": "markdown"
+    },
+    {
+      "title": "Докупка пользователей без продления подписки",
+      "file": "buy/users_wo_sub.md",
+      "url": "https://www.amocrm.ru/support/buy/users_wo_sub/",
+      "trigger": "Официальная база знаний AmoCRM → buy",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/buy/users_wo_sub/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автозакрытие беседы",
+      "file": "communications/autoclose_conversation.md",
+      "url": "https://www.amocrm.ru/support/communications/autoclose_conversation/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/autoclose_conversation/",
+      "format": "markdown"
+    },
+    {
+      "title": "Список ботов",
+      "file": "communications/bot_list.md",
+      "url": "https://www.amocrm.ru/support/communications/bot_list/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/bot_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Беседы и чаты",
+      "file": "communications/conversations_and_chats.md",
+      "url": "https://www.amocrm.ru/support/communications/conversations_and_chats/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/conversations_and_chats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Беседы в разделе “Чаты и мессенджеры”",
+      "file": "communications/conversations_chats.md",
+      "url": "https://www.amocrm.ru/support/communications/conversations_chats/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/conversations_chats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Голосовые сообщения",
+      "file": "communications/golosovye-soobshcheniya.md",
+      "url": "https://www.amocrm.ru/support/communications/golosovye-soobshcheniya/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/golosovye-soobshcheniya/",
+      "format": "markdown"
+    },
+    {
+      "title": "ImBox",
+      "file": "communications/imbox.md",
+      "url": "https://www.amocrm.ru/support/communications/imbox/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/imbox/",
+      "format": "markdown"
+    },
+    {
+      "title": "NPS (Индекс потребительской лояльности)",
+      "file": "communications/nps.md",
+      "url": "https://www.amocrm.ru/support/communications/nps/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/nps/",
+      "format": "markdown"
+    },
+    {
+      "title": "Шаблоны ответов для чатов",
+      "file": "communications/templates_chats.md",
+      "url": "https://www.amocrm.ru/support/communications/templates_chats/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/templates_chats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггеры salesbot без Digital Pipeline",
+      "file": "communications/trigger_salesbot_nodp.md",
+      "url": "https://www.amocrm.ru/support/communications/trigger_salesbot_nodp/",
+      "trigger": "Официальная база знаний AmoCRM → communications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/communications/trigger_salesbot_nodp/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание нового контакта или компании",
+      "file": "contacts_company/create_new_contact_or_company.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/create_new_contact_or_company/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/create_new_contact_or_company/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление и восстановление контакта и компании",
+      "file": "contacts_company/delete_and_recovery_remote_contact.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/delete_and_recovery_remote_contact/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/delete_and_recovery_remote_contact/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование контакта и компании",
+      "file": "contacts_company/edit_contact.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/edit_contact/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/edit_contact/",
+      "format": "markdown"
+    },
+    {
+      "title": "Фильтры в Списках",
+      "file": "contacts_company/filters_in_contacts.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/filters_in_contacts/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/filters_in_contacts/",
+      "format": "markdown"
+    },
+    {
+      "title": "Имя и фамилия в контактах",
+      "file": "contacts_company/first_last_name.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/first_last_name/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/first_last_name/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по контактам?",
+      "file": "contacts_company/questions_about_contacts.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/questions_about_contacts/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/questions_about_contacts/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск и фильтрация контактов и компаний",
+      "file": "contacts_company/search_and_contact_filter.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/search_and_contact_filter/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/search_and_contact_filter/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройки таблицы контактов и компаний",
+      "file": "contacts_company/table_settings_contacts.md",
+      "url": "https://www.amocrm.ru/support/contacts_company/table_settings_contacts/",
+      "trigger": "Официальная база знаний AmoCRM → contacts_company",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/contacts_company/table_settings_contacts/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автоматические и массовые действия с покупателями",
+      "file": "customers/auto_mass_actions_customers.md",
+      "url": "https://www.amocrm.ru/support/customers/auto_mass_actions_customers/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/auto_mass_actions_customers/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автоматическое создание покупателя",
+      "file": "customers/automat_creation_buyer.md",
+      "url": "https://www.amocrm.ru/support/customers/automat_creation_buyer/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/automat_creation_buyer/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание покупателя",
+      "file": "customers/create_new_customer.md",
+      "url": "https://www.amocrm.ru/support/customers/create_new_customer/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/create_new_customer/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание покупки",
+      "file": "customers/create_purchase.md",
+      "url": "https://www.amocrm.ru/support/customers/create_purchase/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/create_purchase/",
+      "format": "markdown"
+    },
+    {
+      "title": "Добавление покупателей в сегмент с динамической датой “Купили за последние N дней”",
+      "file": "customers/customer_dynamic_date.md",
+      "url": "https://www.amocrm.ru/support/customers/customer_dynamic_date/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/customer_dynamic_date/",
+      "format": "markdown"
+    },
+    {
+      "title": "Покупатели",
+      "file": "customers/customers.md",
+      "url": "https://www.amocrm.ru/support/customers/customers/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/customers/",
+      "format": "markdown"
+    },
+    {
+      "title": "Динамическая сегментация",
+      "file": "customers/dynamic_segmentation.md",
+      "url": "https://www.amocrm.ru/support/customers/dynamic_segmentation/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/dynamic_segmentation/",
+      "format": "markdown"
+    },
+    {
+      "title": "Карта лояльности",
+      "file": "customers/loyalty_card.md",
+      "url": "https://www.amocrm.ru/support/customers/loyalty_card/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/loyalty_card/",
+      "format": "markdown"
+    },
+    {
+      "title": "Marketing bot (Salesbot в покупателях)",
+      "file": "customers/marketing-bot.md",
+      "url": "https://www.amocrm.ru/support/customers/marketing-bot/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/marketing-bot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Периодические покупки",
+      "file": "customers/recurring_purchases.md",
+      "url": "https://www.amocrm.ru/support/customers/recurring_purchases/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/recurring_purchases/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск и просмотр покупателя",
+      "file": "customers/search_and_view_customers.md",
+      "url": "https://www.amocrm.ru/support/customers/search_and_view_customers/",
+      "trigger": "Официальная база знаний AmoCRM → customers",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/customers/search_and_view_customers/",
+      "format": "markdown"
+    },
+    {
+      "title": "Вывод на рабочий стол среднего чека, суммы и количества покупок",
+      "file": "desktop/average_check.md",
+      "url": "https://www.amocrm.ru/support/desktop/average_check/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/average_check/",
+      "format": "markdown"
+    },
+    {
+      "title": "Блоки рабочего стола",
+      "file": "desktop/blocks_of_desktop.md",
+      "url": "https://www.amocrm.ru/support/desktop/blocks_of_desktop/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/blocks_of_desktop/",
+      "format": "markdown"
+    },
+    {
+      "title": "Изменение элементов на рабочем столе",
+      "file": "desktop/edit_desktop_elements.md",
+      "url": "https://www.amocrm.ru/support/desktop/edit_desktop_elements/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/edit_desktop_elements/",
+      "format": "markdown"
+    },
+    {
+      "title": "Фильтры на рабочем столе",
+      "file": "desktop/filters_on_desktop.md",
+      "url": "https://www.amocrm.ru/support/desktop/filters_on_desktop/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/filters_on_desktop/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по рабочему столу?",
+      "file": "desktop/questions_about_desktop.md",
+      "url": "https://www.amocrm.ru/support/desktop/questions_about_desktop/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/questions_about_desktop/",
+      "format": "markdown"
+    },
+    {
+      "title": "Перенос виджетов рабочего стола в регулярный отчёт",
+      "file": "desktop/statsbotwidgets.md",
+      "url": "https://www.amocrm.ru/support/desktop/statsbotwidgets/",
+      "trigger": "Официальная база знаний AmoCRM → desktop",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/desktop/statsbotwidgets/",
+      "format": "markdown"
+    },
+    {
+      "title": "Реклама ВКонтакте",
+      "file": "digitalpipeline/ads_vk.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/ads_vk/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/ads_vk/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер Businessbot",
+      "file": "digitalpipeline/businessbot.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/businessbot/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/businessbot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Копирование, экспорт, импорт Salesbot",
+      "file": "digitalpipeline/copy_import_export_salesbot.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/copy_import_export_salesbot/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/copy_import_export_salesbot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер генерация анкеты",
+      "file": "digitalpipeline/individual_app_form.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/individual_app_form/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/individual_app_form/",
+      "format": "markdown"
+    },
+    {
+      "title": "Salesbot. Распределение (Round Robin)",
+      "file": "digitalpipeline/round-robin.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/round-robin/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/round-robin/",
+      "format": "markdown"
+    },
+    {
+      "title": "RPA бот",
+      "file": "digitalpipeline/rpa_bot.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/rpa_bot/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/rpa_bot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Salesbot",
+      "file": "digitalpipeline/salesbot.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/salesbot/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/salesbot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Скоринг",
+      "file": "digitalpipeline/scoring.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/scoring/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/scoring/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер создания задачи",
+      "file": "digitalpipeline/task_creation_trigger.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/task_creation_trigger/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/task_creation_trigger/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер смены статуса",
+      "file": "digitalpipeline/trigger_change_stage.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_change_stage/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_change_stage/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер завершения задачи",
+      "file": "digitalpipeline/trigger_close_task.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_close_task/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_close_task/",
+      "format": "markdown"
+    },
+    {
+      "title": "Условия(события) запуска триггеров",
+      "file": "digitalpipeline/trigger_conditions.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_conditions/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_conditions/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер создания покупателя",
+      "file": "digitalpipeline/trigger_creating_buyer.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_creating_buyer/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_creating_buyer/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер создания сделки",
+      "file": "digitalpipeline/trigger_creating_lead.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_creating_lead/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_creating_lead/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер удаления файлов",
+      "file": "digitalpipeline/trigger_delete_file.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_delete_file/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_delete_file/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер изменения поля",
+      "file": "digitalpipeline/trigger_edit_field.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_edit_field/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_edit_field/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер редактирования тегов",
+      "file": "digitalpipeline/trigger_edit_tag.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_edit_tag/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_edit_tag/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер Salesbot",
+      "file": "digitalpipeline/trigger_salesbot.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_salesbot/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_salesbot/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер отправки письма",
+      "file": "digitalpipeline/trigger_sending_letter.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_sending_letter/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_sending_letter/",
+      "format": "markdown"
+    },
+    {
+      "title": "Триггер отправить webhook",
+      "file": "digitalpipeline/trigger_webhook.md",
+      "url": "https://www.amocrm.ru/support/digitalpipeline/trigger_webhook/",
+      "trigger": "Официальная база знаний AmoCRM → digitalpipeline",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/digitalpipeline/trigger_webhook/",
+      "format": "markdown"
+    },
+    {
+      "title": "Смена Персонального на Корпоративный ящик",
+      "file": "email/application_for_corporate_email-2.md",
+      "url": "https://www.amocrm.ru/support/email/application_for_corporate_email-2/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/application_for_corporate_email-2/",
+      "format": "markdown"
+    },
+    {
+      "title": "Заявки на корпоративную почту",
+      "file": "email/application_for_corporate_email.md",
+      "url": "https://www.amocrm.ru/support/email/application_for_corporate_email/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/application_for_corporate_email/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автоматическое создание контактов",
+      "file": "email/automatic_creat_contact.md",
+      "url": "https://www.amocrm.ru/support/email/automatic_creat_contact/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/automatic_creat_contact/",
+      "format": "markdown"
+    },
+    {
+      "title": "Цепочка писем. Логика группировки",
+      "file": "email/chain_letter_the_logic_group.md",
+      "url": "https://www.amocrm.ru/support/email/chain_letter_the_logic_group/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/chain_letter_the_logic_group/",
+      "format": "markdown"
+    },
+    {
+      "title": "Подключение почты",
+      "file": "email/connect_email.md",
+      "url": "https://www.amocrm.ru/support/email/connect_email/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/connect_email/",
+      "format": "markdown"
+    },
+    {
+      "title": "Подключение домена в amoCRM",
+      "file": "email/connecting_a_domain_to_amocrm.md",
+      "url": "https://www.amocrm.ru/support/email/connecting_a_domain_to_amocrm/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/connecting_a_domain_to_amocrm/",
+      "format": "markdown"
+    },
+    {
+      "title": "Корпоративный почтовый ящик (Общий ящик)",
+      "file": "email/corporate_mail.md",
+      "url": "https://www.amocrm.ru/support/email/corporate_mail/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/corporate_mail/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление писем",
+      "file": "email/delete_email.md",
+      "url": "https://www.amocrm.ru/support/email/delete_email/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/delete_email/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление почтового ящика",
+      "file": "email/delete_mailbox.md",
+      "url": "https://www.amocrm.ru/support/email/delete_mailbox/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/delete_mailbox/",
+      "format": "markdown"
+    },
+    {
+      "title": "Письмо в очереди на отправку",
+      "file": "email/email_in_queue_for_sending.md",
+      "url": "https://www.amocrm.ru/support/email/email_in_queue_for_sending/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/email_in_queue_for_sending/",
+      "format": "markdown"
+    },
+    {
+      "title": "Шаблон письма и подпись",
+      "file": "email/email_templates_signature.md",
+      "url": "https://www.amocrm.ru/support/email/email_templates_signature/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/email_templates_signature/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ошибки при отправке и подключении почты",
+      "file": "email/error_sending_and_connecting_mail.md",
+      "url": "https://www.amocrm.ru/support/email/error_sending_and_connecting_mail/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/error_sending_and_connecting_mail/",
+      "format": "markdown"
+    },
+    {
+      "title": "Список исключений",
+      "file": "email/exception_list.md",
+      "url": "https://www.amocrm.ru/support/email/exception_list/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/exception_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Файлы и картинки в письме",
+      "file": "email/files_and_pictures_letter.md",
+      "url": "https://www.amocrm.ru/support/email/files_and_pictures_letter/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/files_and_pictures_letter/",
+      "format": "markdown"
+    },
+    {
+      "title": "Нет неразобранного по Входящему письму",
+      "file": "email/no_unsorted_incoming_mail.md",
+      "url": "https://www.amocrm.ru/support/email/no_unsorted_incoming_mail/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/no_unsorted_incoming_mail/",
+      "format": "markdown"
+    },
+    {
+      "title": "Не приходят письма, перестал обновляться ящик",
+      "file": "email/not_updated_email.md",
+      "url": "https://www.amocrm.ru/support/email/not_updated_email/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/not_updated_email/",
+      "format": "markdown"
+    },
+    {
+      "title": "Персональный почтовый ящик (Личный ящик)",
+      "file": "email/personal_mail.md",
+      "url": "https://www.amocrm.ru/support/email/personal_mail/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/personal_mail/",
+      "format": "markdown"
+    },
+    {
+      "title": "Системные ящики (bcc)",
+      "file": "email/system_email_bbc.md",
+      "url": "https://www.amocrm.ru/support/email/system_email_bbc/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/system_email_bbc/",
+      "format": "markdown"
+    },
+    {
+      "title": "Письмо пришло в нечитаемом формате",
+      "file": "email/the_letter_came_unreadable_format.md",
+      "url": "https://www.amocrm.ru/support/email/the_letter_came_unreadable_format/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/the_letter_came_unreadable_format/",
+      "format": "markdown"
+    },
+    {
+      "title": "Двухфакторная аутентификация при подключении почтового ящика",
+      "file": "email/two-factor_authentication.md",
+      "url": "https://www.amocrm.ru/support/email/two-factor_authentication/",
+      "trigger": "Официальная база знаний AmoCRM → email",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/email/two-factor_authentication/",
+      "format": "markdown"
+    },
+    {
+      "title": "Не получается сделать экспорт закрытых сделок",
+      "file": "export/export_closed_leads.md",
+      "url": "https://www.amocrm.ru/support/export/export_closed_leads/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/export_closed_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Полный экспорт данных",
+      "file": "export/export_full.md",
+      "url": "https://www.amocrm.ru/support/export/export_full/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/export_full/",
+      "format": "markdown"
+    },
+    {
+      "title": "Экспорт сделок",
+      "file": "export/export_leads.md",
+      "url": "https://www.amocrm.ru/support/export/export_leads/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/export_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Экспорт контактов или компаний",
+      "file": "export/export_list.md",
+      "url": "https://www.amocrm.ru/support/export/export_list/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/export_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ограничения экспорта",
+      "file": "export/limit_export.md",
+      "url": "https://www.amocrm.ru/support/export/limit_export/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/limit_export/",
+      "format": "markdown"
+    },
+    {
+      "title": "Нет кнопки “Экспорт” в аккаунте",
+      "file": "export/no_button_export.md",
+      "url": "https://www.amocrm.ru/support/export/no_button_export/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/no_button_export/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как мне перенести все данные из одного аккаунта в другой?",
+      "file": "export/transfer_information_account.md",
+      "url": "https://www.amocrm.ru/support/export/transfer_information_account/",
+      "trigger": "Официальная база знаний AmoCRM → export",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/export/transfer_information_account/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание поля",
+      "file": "field/create_a_field.md",
+      "url": "https://www.amocrm.ru/support/field/create_a_field/",
+      "trigger": "Официальная база знаний AmoCRM → field",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/field/create_a_field/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование полей",
+      "file": "field/edit_the_fields.md",
+      "url": "https://www.amocrm.ru/support/field/edit_the_fields/",
+      "trigger": "Официальная база знаний AmoCRM → field",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/field/edit_the_fields/",
+      "format": "markdown"
+    },
+    {
+      "title": "Типы полей",
+      "file": "field/field_types.md",
+      "url": "https://www.amocrm.ru/support/field/field_types/",
+      "trigger": "Официальная база знаний AmoCRM → field",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/field/field_types/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по полям?",
+      "file": "field/questions_about_field.md",
+      "url": "https://www.amocrm.ru/support/field/questions_about_field/",
+      "trigger": "Официальная база знаний AmoCRM → field",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/field/questions_about_field/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание и редактирование форм",
+      "file": "forms/create_and_edit_forms.md",
+      "url": "https://www.amocrm.ru/support/forms/create_and_edit_forms/",
+      "trigger": "Официальная база знаний AmoCRM → forms",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/forms/create_and_edit_forms/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка параметров формы в amoCRM",
+      "file": "forms/setting_form_options.md",
+      "url": "https://www.amocrm.ru/support/forms/setting_form_options/",
+      "trigger": "Официальная база знаний AmoCRM → forms",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/forms/setting_form_options/",
+      "format": "markdown"
+    },
+    {
+      "title": "Установка формы на сайте или лендинге",
+      "file": "forms/setup_form_on_site.md",
+      "url": "https://www.amocrm.ru/support/forms/setup_form_on_site/",
+      "trigger": "Официальная база знаний AmoCRM → forms",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/forms/setup_form_on_site/",
+      "format": "markdown"
+    },
+    {
+      "title": "Возможности бесплатного пользователя",
+      "file": "free_user/chance_free_users.md",
+      "url": "https://www.amocrm.ru/support/free_user/chance_free_users/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/chance_free_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание бесплатного пользователя",
+      "file": "free_user/create_free_users.md",
+      "url": "https://www.amocrm.ru/support/free_user/create_free_users/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/create_free_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление бесплатного пользователя",
+      "file": "free_user/delete_free_users.md",
+      "url": "https://www.amocrm.ru/support/free_user/delete_free_users/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/delete_free_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как сделать бесплатного пользователя – платным?",
+      "file": "free_user/how_free_user_paid.md",
+      "url": "https://www.amocrm.ru/support/free_user/how_free_user_paid/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/how_free_user_paid/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ограничение бесплатных пользователей",
+      "file": "free_user/limit_free_user.md",
+      "url": "https://www.amocrm.ru/support/free_user/limit_free_user/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/limit_free_user/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как авторизоваться бесплатному пользователю?",
+      "file": "free_user/login_free_users.md",
+      "url": "https://www.amocrm.ru/support/free_user/login_free_users/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/login_free_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Уведомления на почту бесплатным пользователям",
+      "file": "free_user/notify_free_users.md",
+      "url": "https://www.amocrm.ru/support/free_user/notify_free_users/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/notify_free_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Может ли бесплатный пользователь работать с мобильным приложением?",
+      "file": "free_user/prilozhenie_free_user.md",
+      "url": "https://www.amocrm.ru/support/free_user/prilozhenie_free_user/",
+      "trigger": "Официальная база знаний AmoCRM → free_user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/free_user/prilozhenie_free_user/",
+      "format": "markdown"
+    },
+    {
+      "title": "Что произойдет, если установлена галочка “не импортировать заголовки”?",
+      "file": "import/box_not_ticked_import.md",
+      "url": "https://www.amocrm.ru/support/import/box_not_ticked_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/box_not_ticked_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск дублей при импорте",
+      "file": "import/doubl_import.md",
+      "url": "https://www.amocrm.ru/support/import/doubl_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/doubl_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ошибки импорта",
+      "file": "import/error_import.md",
+      "url": "https://www.amocrm.ru/support/import/error_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/error_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Возможно ли импортировать каталоги?",
+      "file": "import/import_catalog.md",
+      "url": "https://www.amocrm.ru/support/import/import_catalog/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/import_catalog/",
+      "format": "markdown"
+    },
+    {
+      "title": "Импорт данных",
+      "file": "import/import_data.md",
+      "url": "https://www.amocrm.ru/support/import/import_data/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/import_data/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ограничения импорта",
+      "file": "import/limit_import.md",
+      "url": "https://www.amocrm.ru/support/import/limit_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/limit_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как массово добавить одновременно и сделки и контакты?",
+      "file": "import/massive_import.md",
+      "url": "https://www.amocrm.ru/support/import/massive_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/massive_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Нет кнопки “Импорт” в аккаунте",
+      "file": "import/no_button_import.md",
+      "url": "https://www.amocrm.ru/support/import/no_button_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/no_button_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Почему не импортируются данные из файла?",
+      "file": "import/no_import.md",
+      "url": "https://www.amocrm.ru/support/import/no_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/no_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сколько времени может импортироваться файл?",
+      "file": "import/time_import.md",
+      "url": "https://www.amocrm.ru/support/import/time_import/",
+      "trigger": "Официальная база знаний AmoCRM → import",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/import/time_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Аналитика по Неразобранному",
+      "file": "incoming_leads/analysis_of_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/analysis_of_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/analysis_of_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автообработка писем (парсинг) и Неразобранное",
+      "file": "incoming_leads/autoworking_letters_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/autoworking_letters_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/autoworking_letters_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Интеграция с сервисом Avito",
+      "file": "incoming_leads/avito.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/avito/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/avito/",
+      "format": "markdown"
+    },
+    {
+      "title": "Телефония в Неразобранном",
+      "file": "incoming_leads/caller_in_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/caller_in_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/caller_in_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Чат Telegram",
+      "file": "incoming_leads/chat_tgrm.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/chat_tgrm/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/chat_tgrm/",
+      "format": "markdown"
+    },
+    {
+      "title": "Чат Вконтакте",
+      "file": "incoming_leads/chat_vk.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/chat_vk/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/chat_vk/",
+      "format": "markdown"
+    },
+    {
+      "title": "Подключение Неразобранного",
+      "file": "incoming_leads/connect_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/connect_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/connect_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "CRM plugin (кнопка)",
+      "file": "incoming_leads/dp_button.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/dp_button/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/dp_button/",
+      "format": "markdown"
+    },
+    {
+      "title": "Форма для сайта и Неразобранное",
+      "file": "incoming_leads/form_for_site_and_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/form_for_site_and_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/form_for_site_and_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Контроль дублей",
+      "file": "incoming_leads/kontrol-dublej.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/kontrol-dublej/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/kontrol-dublej/",
+      "format": "markdown"
+    },
+    {
+      "title": "Логика отображения Неразобранного",
+      "file": "incoming_leads/logic_of_show_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/logic_of_show_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/logic_of_show_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Почта в Неразобранном",
+      "file": "incoming_leads/mail_in_unsorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/mail_in_unsorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/mail_in_unsorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "MAX",
+      "file": "incoming_leads/max.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/max/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/max/",
+      "format": "markdown"
+    },
+    {
+      "title": "Онлайн-чат",
+      "file": "incoming_leads/onlinechat.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/onlinechat/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/onlinechat/",
+      "format": "markdown"
+    },
+    {
+      "title": "Переименование источников",
+      "file": "incoming_leads/rename_insorted.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/rename_insorted/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/rename_insorted/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сайт визитка",
+      "file": "incoming_leads/sajt-vizitka.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/sajt-vizitka/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/sajt-vizitka/",
+      "format": "markdown"
+    },
+    {
+      "title": "VK Leads ADS",
+      "file": "incoming_leads/vk_leads_ads.md",
+      "url": "https://www.amocrm.ru/support/incoming_leads/vk_leads_ads/",
+      "trigger": "Официальная база знаний AmoCRM → incoming_leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/incoming_leads/vk_leads_ads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как добавить контакт/компанию в сделку?",
+      "file": "leads/add_contact_company.md",
+      "url": "https://www.amocrm.ru/support/leads/add_contact_company/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/add_contact_company/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание и удаление воронки сделок",
+      "file": "leads/add_delete_pipeline.md",
+      "url": "https://www.amocrm.ru/support/leads/add_delete_pipeline/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/add_delete_pipeline/",
+      "format": "markdown"
+    },
+    {
+      "title": "Добавление файла к карточке сделки",
+      "file": "leads/add_file_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/add_file_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/add_file_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Другие сделки контактов",
+      "file": "leads/another_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/another_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/another_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Кнопка активности в карточке сделки (добавить задачу, примечание/отправить письмо/написать в чат)",
+      "file": "leads/button_activity.md",
+      "url": "https://www.amocrm.ru/support/leads/button_activity/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/button_activity/",
+      "format": "markdown"
+    },
+    {
+      "title": "Внешний вид карточки",
+      "file": "leads/card_view.md",
+      "url": "https://www.amocrm.ru/support/leads/card_view/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/card_view/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание нового фильтра",
+      "file": "leads/create_new_filter.md",
+      "url": "https://www.amocrm.ru/support/leads/create_new_filter/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/create_new_filter/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание новой сделки",
+      "file": "leads/create_new_lead.md",
+      "url": "https://www.amocrm.ru/support/leads/create_new_lead/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/create_new_lead/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление и восстановление сделок",
+      "file": "leads/delete_recovery_remote_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/delete_recovery_remote_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/delete_recovery_remote_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование сделки",
+      "file": "leads/edit_lead.md",
+      "url": "https://www.amocrm.ru/support/leads/edit_lead/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/edit_lead/",
+      "format": "markdown"
+    },
+    {
+      "title": "Источники сделок",
+      "file": "leads/istochniki-sdelok.md",
+      "url": "https://www.amocrm.ru/support/leads/istochniki-sdelok/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/istochniki-sdelok/",
+      "format": "markdown"
+    },
+    {
+      "title": "Кабинет клиента",
+      "file": "leads/kabinet-klienta.md",
+      "url": "https://www.amocrm.ru/support/leads/kabinet-klienta/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/kabinet-klienta/",
+      "format": "markdown"
+    },
+    {
+      "title": "Массовые изменения сделок",
+      "file": "leads/mass_transform_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/mass_transform_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/mass_transform_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск дублей и объединение сделок",
+      "file": "leads/merge_duplicate_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/merge_duplicate_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/merge_duplicate_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Множественные беседы в истории карточки",
+      "file": "leads/multichats.md",
+      "url": "https://www.amocrm.ru/support/leads/multichats/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/multichats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Менеджер не видит сделку",
+      "file": "leads/not_see_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/not_see_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/not_see_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Менеджер не видит контакт/компанию в сделке",
+      "file": "leads/not_see_lists.md",
+      "url": "https://www.amocrm.ru/support/leads/not_see_lists/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/not_see_lists/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по сделкам?",
+      "file": "leads/questions_about_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/questions_about_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/questions_about_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск и просмотр сделки",
+      "file": "leads/search_and_view_lead.md",
+      "url": "https://www.amocrm.ru/support/leads/search_and_view_lead/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/search_and_view_lead/",
+      "format": "markdown"
+    },
+    {
+      "title": "Раздел “Статистика”",
+      "file": "leads/section-statistics.md",
+      "url": "https://www.amocrm.ru/support/leads/section-statistics/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/section-statistics/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка списка сделок",
+      "file": "leads/setting_list_of_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/setting_list_of_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/setting_list_of_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Быстрое добавление сделки",
+      "file": "leads/speed_add_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/speed_add_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/speed_add_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Участники в карточке",
+      "file": "leads/subscribers_in_card.md",
+      "url": "https://www.amocrm.ru/support/leads/subscribers_in_card/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/subscribers_in_card/",
+      "format": "markdown"
+    },
+    {
+      "title": "Не могу написать письмо из сделки/пропала кнопка написать письмо из amoCRM",
+      "file": "leads/write_email_leads.md",
+      "url": "https://www.amocrm.ru/support/leads/write_email_leads/",
+      "trigger": "Официальная база знаний AmoCRM → leads",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/leads/write_email_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Добавление нового элемента списка",
+      "file": "lists/add_new_list_element.md",
+      "url": "https://www.amocrm.ru/support/lists/add_new_list_element/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/add_new_list_element/",
+      "format": "markdown"
+    },
+    {
+      "title": "amoPay: Конструктор счета",
+      "file": "lists/amopay.md",
+      "url": "https://www.amocrm.ru/support/lists/amopay/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/amopay/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание, удаление и изменение нового списка",
+      "file": "lists/create_new_list.md",
+      "url": "https://www.amocrm.ru/support/lists/create_new_list/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/create_new_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Списки в мобильном приложении",
+      "file": "lists/element_app.md",
+      "url": "https://www.amocrm.ru/support/lists/element_app/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/element_app/",
+      "format": "markdown"
+    },
+    {
+      "title": "Список счетов и покупок",
+      "file": "lists/list-of-invoices-and-purchases.md",
+      "url": "https://www.amocrm.ru/support/lists/list-of-invoices-and-purchases/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/list-of-invoices-and-purchases/",
+      "format": "markdown"
+    },
+    {
+      "title": "Товары",
+      "file": "lists/products.md",
+      "url": "https://www.amocrm.ru/support/lists/products/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/products/",
+      "format": "markdown"
+    },
+    {
+      "title": "Переименование каталогов/списков",
+      "file": "lists/rename_catalogs.md",
+      "url": "https://www.amocrm.ru/support/lists/rename_catalogs/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/rename_catalogs/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка списков",
+      "file": "lists/setting_lists.md",
+      "url": "https://www.amocrm.ru/support/lists/setting_lists/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/setting_lists/",
+      "format": "markdown"
+    },
+    {
+      "title": "Работа со списками",
+      "file": "lists/work_with_lists.md",
+      "url": "https://www.amocrm.ru/support/lists/work_with_lists/",
+      "trigger": "Официальная база знаний AmoCRM → lists",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/lists/work_with_lists/",
+      "format": "markdown"
+    },
+    {
+      "title": "Caller ID (Определение номера телефона при звонках)",
+      "file": "mobile_apps/caller_id.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/caller_id/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/caller_id/",
+      "format": "markdown"
+    },
+    {
+      "title": "Звонки из приложения",
+      "file": "mobile_apps/calls_from_the_app.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/calls_from_the_app/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/calls_from_the_app/",
+      "format": "markdown"
+    },
+    {
+      "title": "Экспорт в адресную книгу",
+      "file": "mobile_apps/export_to_address_book.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/export_to_address_book/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/export_to_address_book/",
+      "format": "markdown"
+    },
+    {
+      "title": "Мобильное приложение",
+      "file": "mobile_apps/mobile_app.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/mobile_app/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/mobile_app/",
+      "format": "markdown"
+    },
+    {
+      "title": "Уведомления приложения",
+      "file": "mobile_apps/notifications_app.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/notifications_app/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/notifications_app/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление экспорта из адресной книги",
+      "file": "mobile_apps/remove_export_address_book.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/remove_export_address_book/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/remove_export_address_book/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сканер визиток",
+      "file": "mobile_apps/scan_bussiness_card.md",
+      "url": "https://www.amocrm.ru/support/mobile_apps/scan_bussiness_card/",
+      "trigger": "Официальная база знаний AmoCRM → mobile_apps",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/mobile_apps/scan_bussiness_card/",
+      "format": "markdown"
+    },
+    {
+      "title": "Опер. день",
+      "file": "operday/operday.md",
+      "url": "https://www.amocrm.ru/support/operday/operday/",
+      "trigger": "Официальная база знаний AmoCRM → operday",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/operday/operday/",
+      "format": "markdown"
+    },
+    {
+      "title": "Тёмная тема",
+      "file": "profile_notifications/dark_theme.md",
+      "url": "https://www.amocrm.ru/support/profile_notifications/dark_theme/",
+      "trigger": "Официальная база знаний AmoCRM → profile_notifications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/profile_notifications/dark_theme/",
+      "format": "markdown"
+    },
+    {
+      "title": "Директ-чаты",
+      "file": "profile_notifications/direct-chats.md",
+      "url": "https://www.amocrm.ru/support/profile_notifications/direct-chats/",
+      "trigger": "Официальная база знаний AmoCRM → profile_notifications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/profile_notifications/direct-chats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Центр уведомлений или центр нотификаций",
+      "file": "profile_notifications/notification_tools.md",
+      "url": "https://www.amocrm.ru/support/profile_notifications/notification_tools/",
+      "trigger": "Официальная база знаний AmoCRM → profile_notifications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/profile_notifications/notification_tools/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройки профиля",
+      "file": "profile_notifications/profile_settings.md",
+      "url": "https://www.amocrm.ru/support/profile_notifications/profile_settings/",
+      "trigger": "Официальная база знаний AmoCRM → profile_notifications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/profile_notifications/profile_settings/",
+      "format": "markdown"
+    },
+    {
+      "title": "Регулярный отчет",
+      "file": "profile_notifications/regular_report.md",
+      "url": "https://www.amocrm.ru/support/profile_notifications/regular_report/",
+      "trigger": "Официальная база знаний AmoCRM → profile_notifications",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/profile_notifications/regular_report/",
+      "format": "markdown"
+    },
+    {
+      "title": "Относительные даты",
+      "file": "search/relative_date.md",
+      "url": "https://www.amocrm.ru/support/search/relative_date/",
+      "trigger": "Официальная база знаний AmoCRM → search",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/search/relative_date/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск по истории сделки",
+      "file": "search/search_and_filter_leads.md",
+      "url": "https://www.amocrm.ru/support/search/search_and_filter_leads/",
+      "trigger": "Официальная база знаний AmoCRM → search",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/search/search_and_filter_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Сквозной поиск",
+      "file": "search/through_search.md",
+      "url": "https://www.amocrm.ru/support/search/through_search/",
+      "trigger": "Официальная база знаний AmoCRM → search",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/search/through_search/",
+      "format": "markdown"
+    },
+    {
+      "title": "Кто имеет доступ к моим данным?",
+      "file": "security/%d0%ba%d1%82%d0%be-%d0%b8%d0%bc%d0%b5%d0%b5%d1%82-%d0%b4%d0%be%d1%81%d1%82%d1%83%d0%bf-%d0%ba-%d0%bc%d0%be%d0%b8%d0%bc-%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d0%bc.md",
+      "url": "https://www.amocrm.ru/support/security/%d0%ba%d1%82%d0%be-%d0%b8%d0%bc%d0%b5%d0%b5%d1%82-%d0%b4%d0%be%d1%81%d1%82%d1%83%d0%bf-%d0%ba-%d0%bc%d0%be%d0%b8%d0%bc-%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d0%bc/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/%d0%ba%d1%82%d0%be-%d0%b8%d0%bc%d0%b5%d0%b5%d1%82-%d0%b4%d0%be%d1%81%d1%82%d1%83%d0%bf-%d0%ba-%d0%bc%d0%be%d0%b8%d0%bc-%d0%b4%d0%b0%d0%bd%d0%bd%d1%8b%d0%bc/",
+      "format": "markdown"
+    },
+    {
+      "title": "2-этапная проверка авторизации(2FA)",
+      "file": "security/2fa.md",
+      "url": "https://www.amocrm.ru/support/security/2fa/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/2fa/",
+      "format": "markdown"
+    },
+    {
+      "title": "Защита авторизации",
+      "file": "security/auth.md",
+      "url": "https://www.amocrm.ru/support/security/auth/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/auth/",
+      "format": "markdown"
+    },
+    {
+      "title": "Полное резервное копирование данных",
+      "file": "security/backup.md",
+      "url": "https://www.amocrm.ru/support/security/backup/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/backup/",
+      "format": "markdown"
+    },
+    {
+      "title": "Изменение API",
+      "file": "security/change_api.md",
+      "url": "https://www.amocrm.ru/support/security/change_api/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/change_api/",
+      "format": "markdown"
+    },
+    {
+      "title": "Скрытие и раскрытие для Супер-полей",
+      "file": "security/hide_fields.md",
+      "url": "https://www.amocrm.ru/support/security/hide_fields/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/hide_fields/",
+      "format": "markdown"
+    },
+    {
+      "title": "Безопасность ваших данных",
+      "file": "security/safety.md",
+      "url": "https://www.amocrm.ru/support/security/safety/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/safety/",
+      "format": "markdown"
+    },
+    {
+      "title": "Раздел Безопасность (апрель 2026)",
+      "file": "security/security.md",
+      "url": "https://www.amocrm.ru/support/security/security/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/security/",
+      "format": "markdown"
+    },
+    {
+      "title": "Где находится Ваш сервер?",
+      "file": "security/server.md",
+      "url": "https://www.amocrm.ru/support/security/server/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/server/",
+      "format": "markdown"
+    },
+    {
+      "title": "Физическая безопасность серверов проекта",
+      "file": "security/servers.md",
+      "url": "https://www.amocrm.ru/support/security/servers/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/servers/",
+      "format": "markdown"
+    },
+    {
+      "title": "Шифрование канала передачи данных",
+      "file": "security/ssl.md",
+      "url": "https://www.amocrm.ru/support/security/ssl/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/ssl/",
+      "format": "markdown"
+    },
+    {
+      "title": "Единый вход в систему (SSO)",
+      "file": "security/sso.md",
+      "url": "https://www.amocrm.ru/support/security/sso/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/sso/",
+      "format": "markdown"
+    },
+    {
+      "title": "Пример подключения SSO",
+      "file": "security/sso_example_okta.md",
+      "url": "https://www.amocrm.ru/support/security/sso_example_okta/",
+      "trigger": "Официальная база знаний AmoCRM → security",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/security/sso_example_okta/",
+      "format": "markdown"
+    },
+    {
+      "title": "амоМаркет",
+      "file": "starting_work/amomarket.md",
+      "url": "https://www.amocrm.ru/support/starting_work/amomarket/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/amomarket/",
+      "format": "markdown"
+    },
+    {
+      "title": "Аналитика",
+      "file": "starting_work/analytics.md",
+      "url": "https://www.amocrm.ru/support/starting_work/analytics/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/analytics/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка карточки и полей",
+      "file": "starting_work/cards.md",
+      "url": "https://www.amocrm.ru/support/starting_work/cards/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/cards/",
+      "format": "markdown"
+    },
+    {
+      "title": "Чаты и коммуникации",
+      "file": "starting_work/chats.md",
+      "url": "https://www.amocrm.ru/support/starting_work/chats/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/chats/",
+      "format": "markdown"
+    },
+    {
+      "title": "Кабинет клиента",
+      "file": "starting_work/clients_account.md",
+      "url": "https://www.amocrm.ru/support/starting_work/clients_account/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/clients_account/",
+      "format": "markdown"
+    },
+    {
+      "title": "Импорт данных",
+      "file": "starting_work/data_import.md",
+      "url": "https://www.amocrm.ru/support/starting_work/data_import/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/data_import/",
+      "format": "markdown"
+    },
+    {
+      "title": "Цифровая воронка",
+      "file": "starting_work/digital_pipeline.md",
+      "url": "https://www.amocrm.ru/support/starting_work/digital_pipeline/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/digital_pipeline/",
+      "format": "markdown"
+    },
+    {
+      "title": "Неразобранное и форма на сайт",
+      "file": "starting_work/forms.md",
+      "url": "https://www.amocrm.ru/support/starting_work/forms/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/forms/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройте почту",
+      "file": "starting_work/mail.md",
+      "url": "https://www.amocrm.ru/support/starting_work/mail/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/mail/",
+      "format": "markdown"
+    },
+    {
+      "title": "Общие настройки",
+      "file": "starting_work/main_settings.md",
+      "url": "https://www.amocrm.ru/support/starting_work/main_settings/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/main_settings/",
+      "format": "markdown"
+    },
+    {
+      "title": "Мобильные приложения",
+      "file": "starting_work/mobile.md",
+      "url": "https://www.amocrm.ru/support/starting_work/mobile/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/mobile/",
+      "format": "markdown"
+    },
+    {
+      "title": "Onboarding mode",
+      "file": "starting_work/onboarding.md",
+      "url": "https://www.amocrm.ru/support/starting_work/onboarding/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/onboarding/",
+      "format": "markdown"
+    },
+    {
+      "title": "Телефония",
+      "file": "starting_work/phones.md",
+      "url": "https://www.amocrm.ru/support/starting_work/phones/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/phones/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка воронки",
+      "file": "starting_work/pipeline.md",
+      "url": "https://www.amocrm.ru/support/starting_work/pipeline/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/pipeline/",
+      "format": "markdown"
+    },
+    {
+      "title": "Пользователи",
+      "file": "starting_work/users.md",
+      "url": "https://www.amocrm.ru/support/starting_work/users/",
+      "trigger": "Официальная база знаний AmoCRM → starting_work",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/starting_work/users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поле типа “Каталоги и Списки”",
+      "file": "superfield/catalogs_and_lists.md",
+      "url": "https://www.amocrm.ru/support/superfield/catalogs_and_lists/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/catalogs_and_lists/",
+      "format": "markdown"
+    },
+    {
+      "title": "Денежное поле",
+      "file": "superfield/currency_field.md",
+      "url": "https://www.amocrm.ru/support/superfield/currency_field/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/currency_field/",
+      "format": "markdown"
+    },
+    {
+      "title": "Свойство формулы для полей",
+      "file": "superfield/field_formulas.md",
+      "url": "https://www.amocrm.ru/support/superfield/field_formulas/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/field_formulas/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка прав для полей",
+      "file": "superfield/field_privilege.md",
+      "url": "https://www.amocrm.ru/support/superfield/field_privilege/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/field_privilege/",
+      "format": "markdown"
+    },
+    {
+      "title": "Скрытие полей на этапах воронки",
+      "file": "superfield/hide_fields_at_pipeline.md",
+      "url": "https://www.amocrm.ru/support/superfield/hide_fields_at_pipeline/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/hide_fields_at_pipeline/",
+      "format": "markdown"
+    },
+    {
+      "title": "Массовое редактирование полей",
+      "file": "superfield/multi_edit.md",
+      "url": "https://www.amocrm.ru/support/superfield/multi_edit/",
+      "trigger": "Официальная база знаний AmoCRM → superfield",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/superfield/multi_edit/",
+      "format": "markdown"
+    },
+    {
+      "title": "Цветные теги",
+      "file": "tags/color_tags.md",
+      "url": "https://www.amocrm.ru/support/tags/color_tags/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/color_tags/",
+      "format": "markdown"
+    },
+    {
+      "title": "Управление тегами",
+      "file": "tags/control_tag.md",
+      "url": "https://www.amocrm.ru/support/tags/control_tag/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/control_tag/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание и добавление нового тега",
+      "file": "tags/create_new_tag.md",
+      "url": "https://www.amocrm.ru/support/tags/create_new_tag/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/create_new_tag/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление и открепление тега",
+      "file": "tags/delete_tag.md",
+      "url": "https://www.amocrm.ru/support/tags/delete_tag/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/delete_tag/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование тега",
+      "file": "tags/edit_tag.md",
+      "url": "https://www.amocrm.ru/support/tags/edit_tag/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/edit_tag/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск по тегам",
+      "file": "tags/search_for_tags.md",
+      "url": "https://www.amocrm.ru/support/tags/search_for_tags/",
+      "trigger": "Официальная база знаний AmoCRM → tags",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tags/search_for_tags/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автоматические действия с задачами",
+      "file": "tasks/auto_action_tasks.md",
+      "url": "https://www.amocrm.ru/support/tasks/auto_action_tasks/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/auto_action_tasks/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание новой задачи",
+      "file": "tasks/create_new_task.md",
+      "url": "https://www.amocrm.ru/support/tasks/create_new_task/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/create_new_task/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование задачи",
+      "file": "tasks/edit_task.md",
+      "url": "https://www.amocrm.ru/support/tasks/edit_task/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/edit_task/",
+      "format": "markdown"
+    },
+    {
+      "title": "Экспорт задач",
+      "file": "tasks/export_tasks.md",
+      "url": "https://www.amocrm.ru/support/tasks/export_tasks/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/export_tasks/",
+      "format": "markdown"
+    },
+    {
+      "title": "Фильтры в Задачах",
+      "file": "tasks/filters_in_tasks.md",
+      "url": "https://www.amocrm.ru/support/tasks/filters_in_tasks/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/filters_in_tasks/",
+      "format": "markdown"
+    },
+    {
+      "title": "Ошибки интеграции с Google Calendar",
+      "file": "tasks/google-calendar-errors.md",
+      "url": "https://www.amocrm.ru/support/tasks/google-calendar-errors/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/google-calendar-errors/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по задачам?",
+      "file": "tasks/questions_about_tasks.md",
+      "url": "https://www.amocrm.ru/support/tasks/questions_about_tasks/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/questions_about_tasks/",
+      "format": "markdown"
+    },
+    {
+      "title": "Поиск и просмотр задачи",
+      "file": "tasks/search_and_view_task.md",
+      "url": "https://www.amocrm.ru/support/tasks/search_and_view_task/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/search_and_view_task/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка напоминаний о задачах",
+      "file": "tasks/setting_reminder_of_tasks.md",
+      "url": "https://www.amocrm.ru/support/tasks/setting_reminder_of_tasks/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/setting_reminder_of_tasks/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка таблицы списка задач",
+      "file": "tasks/setting_table_of_task_list.md",
+      "url": "https://www.amocrm.ru/support/tasks/setting_table_of_task_list/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/setting_table_of_task_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Аналитика и статистика по задачам",
+      "file": "tasks/task_analyst.md",
+      "url": "https://www.amocrm.ru/support/tasks/task_analyst/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/task_analyst/",
+      "format": "markdown"
+    },
+    {
+      "title": "Отображение задач в разделе “Сделки”",
+      "file": "tasks/tasks_in_leads.md",
+      "url": "https://www.amocrm.ru/support/tasks/tasks_in_leads/",
+      "trigger": "Официальная база знаний AmoCRM → tasks",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/tasks/tasks_in_leads/",
+      "format": "markdown"
+    },
+    {
+      "title": "Мониторинг активности",
+      "file": "user/activity_monitoring.md",
+      "url": "https://www.amocrm.ru/support/user/activity_monitoring/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/activity_monitoring/",
+      "format": "markdown"
+    },
+    {
+      "title": "Лог авторизаций и белый список ip-адресов",
+      "file": "user/authorization_log.md",
+      "url": "https://www.amocrm.ru/support/user/authorization_log/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/authorization_log/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание группы пользователей",
+      "file": "user/create_user_groups.md",
+      "url": "https://www.amocrm.ru/support/user/create_user_groups/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/create_user_groups/",
+      "format": "markdown"
+    },
+    {
+      "title": "Создание пользователя",
+      "file": "user/create_users.md",
+      "url": "https://www.amocrm.ru/support/user/create_users/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/create_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Удаление пользователя/отключение активности",
+      "file": "user/delete_users_off_active.md",
+      "url": "https://www.amocrm.ru/support/user/delete_users_off_active/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/delete_users_off_active/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка видимости разделов",
+      "file": "user/edit_left_section_list.md",
+      "url": "https://www.amocrm.ru/support/user/edit_left_section_list/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/edit_left_section_list/",
+      "format": "markdown"
+    },
+    {
+      "title": "Редактирование пользователя",
+      "file": "user/edit_users.md",
+      "url": "https://www.amocrm.ru/support/user/edit_users/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/edit_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как изменить e-mail пользователя и пароль?",
+      "file": "user/login.md",
+      "url": "https://www.amocrm.ru/support/user/login/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/login/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настроить отдельный доступ к воронке",
+      "file": "user/prava_user_voronka.md",
+      "url": "https://www.amocrm.ru/support/user/prava_user_voronka/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/prava_user_voronka/",
+      "format": "markdown"
+    },
+    {
+      "title": "Остались вопросы по пользователям?",
+      "file": "user/questions_about_users.md",
+      "url": "https://www.amocrm.ru/support/user/questions_about_users/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/questions_about_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Уровни и взаимосвязь прав пользователей",
+      "file": "user/setting_right_level_users.md",
+      "url": "https://www.amocrm.ru/support/user/setting_right_level_users/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/setting_right_level_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Настройка прав пользователя",
+      "file": "user/setting_right_users.md",
+      "url": "https://www.amocrm.ru/support/user/setting_right_users/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/setting_right_users/",
+      "format": "markdown"
+    },
+    {
+      "title": "Фильтры в пользователях",
+      "file": "user/user_filters.md",
+      "url": "https://www.amocrm.ru/support/user/user_filters/",
+      "trigger": "Официальная база знаний AmoCRM → user",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/user/user_filters/",
+      "format": "markdown"
+    },
+    {
+      "title": "Автоматическая загрузка файлов",
+      "file": "vaultfile/download_files.md",
+      "url": "https://www.amocrm.ru/support/vaultfile/download_files/",
+      "trigger": "Официальная база знаний AmoCRM → vaultfile",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/vaultfile/download_files/",
+      "format": "markdown"
+    },
+    {
+      "title": "Файлы в карточке",
+      "file": "vaultfile/files_in_card.md",
+      "url": "https://www.amocrm.ru/support/vaultfile/files_in_card/",
+      "trigger": "Официальная база знаний AmoCRM → vaultfile",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/vaultfile/files_in_card/",
+      "format": "markdown"
+    },
+    {
+      "title": "Файловое пространство",
+      "file": "vaultfile/filespace.md",
+      "url": "https://www.amocrm.ru/support/vaultfile/filespace/",
+      "trigger": "Официальная база знаний AmoCRM → vaultfile",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/vaultfile/filespace/",
+      "format": "markdown"
+    },
+    {
+      "title": "Интеграция с 1С",
+      "file": "widgets/1c.md",
+      "url": "https://www.amocrm.ru/support/widgets/1c/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/1c/",
+      "format": "markdown"
+    },
+    {
+      "title": "1С: УНФ",
+      "file": "widgets/1c_unf.md",
+      "url": "https://www.amocrm.ru/support/widgets/1c_unf/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/1c_unf/",
+      "format": "markdown"
+    },
+    {
+      "title": "АльфаБизнес Эквайринг",
+      "file": "widgets/alfabank_acquiring.md",
+      "url": "https://www.amocrm.ru/support/widgets/alfabank_acquiring/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/alfabank_acquiring/",
+      "format": "markdown"
+    },
+    {
+      "title": "Как можно доработать программу?",
+      "file": "widgets/api.md",
+      "url": "https://www.amocrm.ru/support/widgets/api/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/api/",
+      "format": "markdown"
+    },
+    {
+      "title": "Генерация документов",
+      "file": "widgets/generaciya-dokumentov.md",
+      "url": "https://www.amocrm.ru/support/widgets/generaciya-dokumentov/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/generaciya-dokumentov/",
+      "format": "markdown"
+    },
+    {
+      "title": "Google Формы и Таблицы",
+      "file": "widgets/google-forms-and-tables.md",
+      "url": "https://www.amocrm.ru/support/widgets/google-forms-and-tables/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/google-forms-and-tables/",
+      "format": "markdown"
+    },
+    {
+      "title": "Подключение Google AdWords",
+      "file": "widgets/google_adwords.md",
+      "url": "https://www.amocrm.ru/support/widgets/google_adwords/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/google_adwords/",
+      "format": "markdown"
+    },
+    {
+      "title": "Google Календарь",
+      "file": "widgets/google_calendar.md",
+      "url": "https://www.amocrm.ru/support/widgets/google_calendar/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/google_calendar/",
+      "format": "markdown"
+    },
+    {
+      "title": "Intercom",
+      "file": "widgets/intercom.md",
+      "url": "https://www.amocrm.ru/support/widgets/intercom/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/intercom/",
+      "format": "markdown"
+    },
+    {
+      "title": "МойСклад",
+      "file": "widgets/moysklad.md",
+      "url": "https://www.amocrm.ru/support/widgets/moysklad/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/moysklad/",
+      "format": "markdown"
+    },
+    {
+      "title": "СберБизнес Эквайринг",
+      "file": "widgets/sber_business_aquiring.md",
+      "url": "https://www.amocrm.ru/support/widgets/sber_business_aquiring/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/sber_business_aquiring/",
+      "format": "markdown"
+    },
+    {
+      "title": "Т-Касса",
+      "file": "widgets/tinkoff_acquiring.md",
+      "url": "https://www.amocrm.ru/support/widgets/tinkoff_acquiring/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/tinkoff_acquiring/",
+      "format": "markdown"
+    },
+    {
+      "title": "ЮKassa",
+      "file": "widgets/ukassa.md",
+      "url": "https://www.amocrm.ru/support/widgets/ukassa/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/ukassa/",
+      "format": "markdown"
+    },
+    {
+      "title": "Яндекс.Метрика",
+      "file": "widgets/yandex_metrika.md",
+      "url": "https://www.amocrm.ru/support/widgets/yandex_metrika/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/yandex_metrika/",
+      "format": "markdown"
+    },
+    {
+      "title": "Интеграция с Zoom",
+      "file": "widgets/zoom.md",
+      "url": "https://www.amocrm.ru/support/widgets/zoom/",
+      "trigger": "Официальная база знаний AmoCRM → widgets",
+      "state": "documentation-only",
+      "description": "Сохранённый текст официальной инструкции.",
+      "source": "https://www.amocrm.ru/support/widgets/zoom/",
+      "format": "markdown"
+    }
+  ]
+}

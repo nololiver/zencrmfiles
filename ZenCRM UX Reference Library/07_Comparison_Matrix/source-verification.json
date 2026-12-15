@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "uiSources": 46,
+  "uiRequestedFiles": 64,
+  "uiRepositoryDocuments": 34,
+  "amoArticles": 286,
+  "bitrixArticles": 12,
+  "bitrixReferenceImages": 34,
+  "otherDocuments": 18,
+  "filesHashChecked": 448,
+  "brokenCatalogLinks": [],
+  "failures": []
+}

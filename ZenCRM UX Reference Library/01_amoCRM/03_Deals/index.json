@@ -1,0 +1,263 @@
+[
+  {
+    "title": "Воронка сделок",
+    "file": "03_Deals/01-pipeline-kanban.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Боковая навигация → Сделки → представление «Сделки»",
+    "state": "screen",
+    "description": "Канбан воронки с этапами, карточкой сделки, быстрым добавлением и переключателями представлений.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Список сделок",
+    "file": "03_Deals/02-deals-list.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?skip_filter=Y",
+    "trigger": "Сделки → переключатель вида «Список»",
+    "state": "screen",
+    "description": "Табличное представление сделок с колонками названия, контакта, компании, этапа и бюджета.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр воронки: сохранённые фильтры и свойства",
+    "file": "03_Deals/03-pipeline-filter.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Воронка → поле «Поиск и фильтр»",
+    "state": "filter-open",
+    "description": "Системные сохранённые фильтры, свойства сделок, статистика, теги и действия фильтра.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр списка сделок",
+    "file": "03_Deals/04-list-filter.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?skip_filter=Y",
+    "trigger": "Список → поле «Поиск и фильтр»",
+    "state": "filter-open",
+    "description": "Панель фильтра в табличном представлении; дополнительно виден сохранённый фильтр «Удаленные».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню «Ещё»",
+    "file": "03_Deals/05-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Воронка → кнопка «Ещё»",
+    "state": "menu-open",
+    "description": "Импорт, экспорт, внешний вид карточки, поиск дублей, массовые действия, сортировка и автообновление.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Быстрое добавление сделки",
+    "file": "03_Deals/06-quick-add.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Воронка → «Быстрое добавление» в первом этапе",
+    "state": "inline-form-open",
+    "description": "Пустая inline-форма с полями сделки, контакта и компании; кнопки «Добавить» и «Отменить» не нажимались.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Форма новой сделки",
+    "file": "03_Deals/07-new-deal-form.png",
+    "url": "https://magazinonce.amocrm.ru/leads/add/?pipeline_id=11615514",
+    "trigger": "Сделки → «Новая сделка»",
+    "state": "create-form-open",
+    "description": "Несохранённая форма новой сделки: основные поля, контакт, компания, этап и примечание.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Выбор воронки",
+    "file": "03_Deals/08-pipeline-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "СДЕЛКИ → стрелка рядом с заголовком",
+    "state": "pipeline-menu-open",
+    "description": "Боковая панель выбора воронки с действием добавления и пунктом «Все сделки».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Поиск сделок: подсказки",
+    "file": "03_Deals/09-search-results.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y&term=%D0%9E%D0%BF%D1%82%D0%BE%D0%B2%D0%B0%D1%8F&typing=y",
+    "trigger": "Поле «Поиск и фильтр» → ввод «Оптовая» без запуска фильтра",
+    "state": "search-suggestions-open",
+    "description": "Строка быстрых результатов с названием сделки, этапом и контактом.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр по дате",
+    "file": "03_Deals/10-filter-date.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → «За все время»",
+    "state": "filter-date-open",
+    "description": "Переключатель «Созданы/Закрыты» и предустановленные календарные периоды; значение не изменялось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр по этапам",
+    "file": "03_Deals/11-filter-statuses.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → «Активные статусы»",
+    "state": "filter-statuses-open",
+    "description": "Список этапов воронки и финальных статусов с текущими отметками; отметки не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Внешний вид карточки сделки",
+    "file": "03_Deals/12-card-appearance.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Воронка → Ещё → Внешний вид карточки",
+    "state": "modal-open",
+    "description": "Модальное окно компоновки карточки с полями и параметрами отображения; «Сохранить» не нажималось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Настройка быстрого добавления",
+    "file": "03_Deals/13-quick-add-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Быстрое добавление → Настройки",
+    "state": "inline-settings-open",
+    "description": "Настройка полей сделки, контакта и компании для inline-формы; изменения не сохранялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Меню «Ещё» в списке",
+    "file": "03_Deals/14-list-more-menu.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?skip_filter=Y",
+    "trigger": "Список → Ещё",
+    "state": "menu-open",
+    "description": "Импорт, экспорт, печать, настройки таблицы и поиск дублей.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Новая сделка: настройка полей",
+    "file": "03_Deals/15-new-deal-settings.png",
+    "url": "https://magazinonce.amocrm.ru/leads/add/?pipeline_id=11615514",
+    "trigger": "Новая сделка → Настроить",
+    "state": "settings-open-unsaved",
+    "description": "Настройка свойств полей и групп в несохранённой форме новой сделки.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Новая сделка: выбор этапа",
+    "file": "03_Deals/16-new-deal-stage-select.png",
+    "url": "https://magazinonce.amocrm.ru/leads/add/?pipeline_id=11615514",
+    "trigger": "Новая сделка → текущий этап",
+    "state": "stage-menu-open-unsaved",
+    "description": "Полный список этапов в несохранённой форме; другой этап не выбирался.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр «Требующие внимания»",
+    "file": "03_Deals/17-filter-attention.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → «Требующие внимания: Не учитывать»",
+    "state": "filter-dropdown-open",
+    "description": "Варианты «Не учитывать», «Нет» и «Есть»; текущее значение сохранено.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Группа фильтра «Беседы и чаты»",
+    "file": "03_Deals/18-filter-chats.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → заголовок «Беседы и чаты»",
+    "state": "filter-group-expanded",
+    "description": "Номер беседы, состояние бесед, прочитанность, последнее сообщение и активные беседы.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Группа фильтра «Связанные контакты»",
+    "file": "03_Deals/19-filter-contacts.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → «Свойства связанных контактов»",
+    "state": "filter-group-expanded",
+    "description": "Имя, дата, задачи, телефон, email и должность связанного контакта.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Группа фильтра «Связанные компании»",
+    "file": "03_Deals/20-filter-companies.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → «Свойства связанных компаний»",
+    "state": "filter-group-expanded",
+    "description": "Название, дата, задачи, телефон, email, web и адрес связанной компании.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Выбор поля статистики в фильтре",
+    "file": "03_Deals/21-filter-statistics-fields.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Статистика → «Выберите поле»",
+    "state": "filter-dropdown-open",
+    "description": "Раскрытый список доступных статистических и рекламных полей; поле не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Редактирование сохранённых фильтров",
+    "file": "03_Deals/22-filter-preset-edit.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → карандаш рядом с «Открытые сделки»",
+    "state": "preset-edit-open",
+    "description": "Режим порядка и редактирования системных пресетов с маркерами и подтверждением; изменения не сохранялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Управление тегами",
+    "file": "03_Deals/23-filter-tag-management.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Теги → Управление",
+    "state": "modal-open",
+    "description": "Модальное окно управления тегами, поиск/добавление и переключатель ограничения; настройки не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Настройка колонок списка",
+    "file": "03_Deals/24-list-columns.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?skip_filter=Y",
+    "trigger": "Список → Ещё → Настройки таблицы",
+    "state": "column-settings-open",
+    "description": "Панель дополнительных полей и порядок основных колонок; «Готово» не нажималось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр по менеджерам",
+    "file": "03_Deals/25-filter-managers.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Менеджеры",
+    "state": "filter-suggest-open",
+    "description": "Список пользователей аккаунта для фильтра по ответственному; значение не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр «Кем создана»",
+    "file": "03_Deals/26-filter-created-by.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Кем создана",
+    "state": "filter-suggest-open",
+    "description": "Список пользователей для фильтра по автору создания; значение не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр «Кем изменена»",
+    "file": "03_Deals/27-filter-modified-by.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Кем изменена",
+    "state": "filter-suggest-open",
+    "description": "Список пользователей для фильтра по автору изменения; значение не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр по задачам",
+    "file": "03_Deals/28-filter-tasks.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Задачи: Все значения",
+    "state": "filter-dropdown-open",
+    "description": "Варианты фильтра по наличию и состоянию задач; значение не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Фильтр по категории неразобранного",
+    "file": "03_Deals/29-filter-unsorted.png",
+    "url": "https://magazinonce.amocrm.ru/leads/pipeline/?skip_filter=Y",
+    "trigger": "Поиск и фильтр → Категория неразобранного",
+    "state": "filter-dropdown-open",
+    "description": "Список доступных категорий неразобранного; значение не выбиралось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]

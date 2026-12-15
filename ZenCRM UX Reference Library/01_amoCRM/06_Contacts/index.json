@@ -1,0 +1,301 @@
+{
+  "source": "https://magazinonce.amocrm.ru/",
+  "capturedAt": "2026-12-15T00:03:01.769Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "readOnly": true,
+  "screenshots": [
+    {
+      "title": "Список контактов",
+      "file": "01-contacts-list.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Списки → Контакты",
+      "state": "default",
+      "description": "Таблица контактов с записью Иван Петров и стандартными колонками.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр контактов",
+      "file": "02-contacts-filter.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Поле «Поиск и фильтр»",
+      "state": "filter-open",
+      "description": "Пресеты, параметры контактов и панель тегов.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр контактов — период",
+      "file": "03-contacts-filter-date.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "В фильтре: «За все время»",
+      "state": "dropdown-open",
+      "description": "Открытый выбор периода без применения фильтра.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр контактов — ответственный",
+      "file": "04-contacts-filter-manager.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "В фильтре: поле ответственного",
+      "state": "dropdown-open",
+      "description": "Открытый выбор пользователей без изменения условий.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Меню списка контактов",
+      "file": "05-contacts-more.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Кнопка «Ещё»",
+      "state": "menu-open",
+      "description": "Печать, добавление компании, экспорт, импорт, настройки таблицы, бизнес-процессы и поиск дублей.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Настройки таблицы контактов",
+      "file": "06-contacts-table-settings.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Ещё → Настройки таблицы",
+      "state": "settings-open",
+      "description": "Дополнительные поля и порядок колонок; изменения не сохранялись.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовые действия контактов",
+      "file": "08-contacts-bulk-selected.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить строку Иван Петров",
+      "state": "bulk-selection",
+      "description": "Панель массовых действий для одного контакта; операции не выполнялись.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовая смена ответственного — раскрыто",
+      "file": "09-contacts-bulk-responsible.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить контакт → «см. отв.»",
+      "state": "form-open",
+      "description": "Модальное окно смены ответственного; пользователь не изменён, операция не запущена.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовое добавление задачи — форма",
+      "file": "10-contacts-bulk-add-task.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить контакт → «доб. задачу»",
+      "state": "form-open",
+      "description": "Открытая форма массовой постановки задачи без сохранения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовое изменение поля — раскрыто",
+      "file": "11-contacts-bulk-edit-field.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить контакт → «изм. поле»",
+      "state": "form-open",
+      "description": "Открытый интерфейс массового изменения поля без выбора и применения значения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовое редактирование тегов — раскрыто",
+      "file": "12-contacts-bulk-edit-tags.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить контакт → «ред. теги»",
+      "state": "form-open",
+      "description": "Открытая панель массового редактирования тегов без сохранения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовое сообщение в мессенджеры — раскрыто",
+      "file": "12b-contacts-bulk-messengers.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "trigger": "Выделить контакт → «написать в мессенджеры»",
+      "state": "form-open",
+      "description": "Пустая форма массового сообщения; текст не введён, сообщение не отправлено, интеграции не подключены.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Все контакты и компании",
+      "file": "13-combined-list.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/?skip_filter=Y",
+      "trigger": "Списки → Все контакты и компании",
+      "state": "default",
+      "description": "Совмещённый список с существующим контактом; компании отсутствуют.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Фильтр совмещённого списка",
+      "file": "14-combined-filter.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/?skip_filter=Y",
+      "trigger": "Поле «Поиск и фильтр»",
+      "state": "filter-open",
+      "description": "Фильтр совмещённого списка контактов и компаний.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Меню совмещённого списка",
+      "file": "15-combined-more.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/?skip_filter=Y",
+      "trigger": "Кнопка «Ещё»",
+      "state": "menu-open",
+      "description": "Действия и настройки совмещённого списка.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Настройки совмещённой таблицы",
+      "file": "16-combined-table-settings.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/?skip_filter=Y",
+      "trigger": "Ещё → Настройки таблицы",
+      "state": "settings-open",
+      "description": "Дополнительные колонки совмещённого списка без сохранения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Массовые действия совмещённого списка",
+      "file": "17-combined-bulk.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/?skip_filter=Y",
+      "trigger": "Выделить контакт в совмещённом списке",
+      "state": "bulk-selection",
+      "description": "Панель массовых действий без запуска операции.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новый контакт — форма",
+      "file": "18-contact-new-form.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/add/",
+      "trigger": "Добавить контакт",
+      "state": "form-new",
+      "description": "Незаполненная форма контакта; кнопка «Добавить» не нажималась.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новый контакт — тип телефона",
+      "file": "19-contact-new-phone-type.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/add/",
+      "trigger": "В форме: «Раб. тел.»",
+      "state": "dropdown-open",
+      "description": "Список типов телефона без выбора.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Новый контакт — тип email",
+      "file": "20-contact-new-email-type.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/add/",
+      "trigger": "В форме: «Email раб.»",
+      "state": "dropdown-open",
+      "description": "Список типов email без выбора.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Карточка контакта — Основное",
+      "file": "21-contact-card-main.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "Список контактов → Иван Петров",
+      "state": "card-main",
+      "description": "Поля контакта, вкладки и хронология. Компания не связана — видна кнопка «Добавить компанию».",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Карточка контакта — меню",
+      "file": "22-contact-card-menu.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "Кнопка с тремя точками рядом с именем",
+      "state": "menu-open",
+      "description": "Копирование имени, печать, теги, экспорт и удаление; действия не выполнялись.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Хронология контакта — развёрнута",
+      "file": "23-contact-timeline-expanded.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "В хронологии: «Развернуть»",
+      "state": "timeline-expanded",
+      "description": "Развёрнутая группа событий создания контакта и связанной сделки.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Хронология контакта — меню «Ещё»",
+      "file": "24-contact-feed-menu.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "Кнопка «Ещё» в области хронологии",
+      "state": "menu-open",
+      "description": "Меню отображения событий хронологии.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Хронология контакта — фильтр",
+      "file": "25-contact-feed-filter.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "Поле «Поиск и фильтр» в хронологии",
+      "state": "filter-open",
+      "description": "Фильтр событий хронологии без применения.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Карточка контакта — Сделки",
+      "file": "26-contact-deals.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083?tab_id=linked_leads",
+      "trigger": "Вкладка «Сделки»",
+      "state": "tab-deals",
+      "description": "Связанная сделка «Оптовая продажа электроники», бюджет, этап и отсутствие задач.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Карточка контакта — Файлы",
+      "file": "27-contact-files-empty.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083?tab_id=files",
+      "trigger": "Вкладка «Файлы»",
+      "state": "empty",
+      "description": "Вкладка файлов без загруженных вложений; загрузка не выполнялась.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    },
+    {
+      "title": "Карточка контакта — настройка полей",
+      "file": "28-contact-card-settings.png",
+      "url": "https://magazinonce.amocrm.ru/contacts/detail/41783083",
+      "trigger": "Вкладка «Настроить»",
+      "state": "settings-open",
+      "description": "Группы и свойства полей контакта и компании; поля не изменялись.",
+      "source": "https://magazinonce.amocrm.ru/",
+      "status": "captured"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "contact-duplicate-results",
+      "title": "Интерфейс пар дублей контактов",
+      "status": "blocked",
+      "reason": "После активации «Поиск дублей» отдельный интерфейс результатов не открылся; доступен только один контакт, пар для объединения нет. Ошибочный PNG, совпадавший со списком, удалён.",
+      "url": "https://magazinonce.amocrm.ru/contacts/list/contacts/?skip_filter=Y",
+      "source": "https://magazinonce.amocrm.ru/"
+    }
+  ]
+}

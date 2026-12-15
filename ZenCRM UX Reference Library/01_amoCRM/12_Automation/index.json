@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Агенты и боты: список и состояния",
+    "file": "01-agents-and-bots.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "Главное меню → AI-агенты и боты",
+    "state": "ready",
+    "description": "Внутренний агент АММА, внешние агенты и создание собственного агента в состоянии «Скоро», расходование токенов «Скоро» и список с одним NPS-ботом.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Каталог триггеров и действий воронки",
+    "file": "02-pipeline-trigger-templates.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Сделки → Настроить → область добавления триггера",
+    "state": "ready",
+    "description": "Доступные шаблоны: Salesbot, AI-агент, создание задачи, webhook, смена статуса и смена ответственного; ниже начинается блок виджетов. Шаблон не выбирался, триггер не добавлялся.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "NPS-бот: визуальный редактор",
+    "file": "03-nps-bot-editor.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "AI-агенты и боты → Бот для NPS",
+    "state": "ready",
+    "description": "Существующий сценарий: триггер «Беседа закрыта», запуск бота, условия автоматического и ручного закрытия и два шага отправки сообщения. Видны кнопки превью и AMMA; сценарий не запускался и не сохранялся.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Превью NPS-бота / dry-run",
+    "file": "03-nps-bot-editor.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "Редактор NPS-бота → Превью бота",
+    "state": "blocked",
+    "description": "Кнопка превью видна, но не нажималась: проверка или dry-run может запустить сценарий, что запрещено условиями захвата.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Шаблон AI-агента",
+    "file": "02-pipeline-trigger-templates.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Каталог триггеров → AI-агент",
+    "state": "blocked",
+    "description": "Шаблон присутствует в каталоге, но его форма не открывалась: вызов и подключение AI запрещены условиями захвата.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Формы отдельных действий воронки",
+    "file": "02-pipeline-trigger-templates.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Каталог триггеров → Salesbot, задача, webhook, статус или ответственный",
+    "state": "blocked",
+    "description": "Формы действий не открывались, поскольку выбор шаблона добавляет черновой триггер в воронку; добавление триггеров запрещено. Доступен снимок общего каталога.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Каналы и версии NPS-бота",
+    "file": "03-nps-bot-editor.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "Редактор NPS-бота → поиск вкладок каналов и версий",
+    "state": "blocked",
+    "description": "В полученном редакторе нет отдельных видимых вкладок каналов или версий; их содержимое не подтверждено. Открытый триггер и шаги показаны на основном снимке.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Редакторы внутреннего и внешних агентов",
+    "file": "01-agents-and-bots.png",
+    "url": "https://magazinonce.amocrm.ru/agents-and-bots/",
+    "trigger": "AI-агенты и боты → карточки агентов",
+    "state": "blocked",
+    "description": "Карточки внешних агентов и создания своего агента показывают «Скоро», поэтому доступного редактора нет. Расширение AMMA и AI-помощь не открывались, чтобы не вызывать AI или платные операции.",
+    "source": "amoCRM live UI"
+  },
+  {
+    "title": "Виджеты в каталоге триггеров",
+    "file": "02-pipeline-trigger-templates.png",
+    "url": "https://magazinonce.amocrm.ru/settings/pipeline/leads/11615514",
+    "trigger": "Каталог триггеров → блок Виджеты",
+    "state": "blocked",
+    "description": "Заголовок блока виден, но в момент полученного снимка под ним оставался индикатор загрузки; состав виджетов не зафиксирован.",
+    "source": "amoCRM live UI"
+  }
+]

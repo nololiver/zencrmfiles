@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Аналитика — анализ продаж",
+    "file": "01-sales-analysis.png",
+    "url": "https://magazinonce.amocrm.ru/stats/pipeline/",
+    "trigger": "Меню «Аналитика» → Анализ продаж",
+    "state": "Фильтр по умолчанию; графики перекрыты заглушкой о недостатке данных",
+    "description": "Меню из шести доступных разделов, этапы воронки, реальные ссылки на сделки, демонстрационные графики с подписью о малом количестве данных и блок прогноза продаж.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Анализ продаж — фильтры",
+    "file": "02-sales-filter.png",
+    "url": "https://magazinonce.amocrm.ru/stats/pipeline/",
+    "trigger": "Кнопка «Фильтр»",
+    "state": "Панель фильтров открыта; значения не применялись",
+    "description": "Доступные поля фильтрации анализа продаж, включая параметры сделок и даты; применение не выполнялось.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Анализ продаж — прогноз: недостаточно данных",
+    "file": "05-sales-forecast.png",
+    "url": "https://magazinonce.amocrm.ru/stats/pipeline/",
+    "trigger": "Прокрутка к блоку «Прогноз продаж»",
+    "state": "blocked",
+    "description": "Область прогноза перекрыта сообщением «Мало данных для построения графика». Значения прогноза на 30, 60 и 90 дней в этом аккаунте не читаются.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Анализ продаж — детализация этапа",
+    "file": "06-sales-stage-drilldown.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?filter%5Bstatus_id%5D%5B0%5D=90880930",
+    "trigger": "Этап «Заявка получена» → значение 1",
+    "state": "Список сделок, отфильтрованный по этапу",
+    "description": "Реальный переход из отчёта к сделке на этапе «Заявка получена».",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика — сводный отчет",
+    "file": "07-consolidated.png",
+    "url": "https://magazinonce.amocrm.ru/stats/consolidated/",
+    "trigger": "Меню «Аналитика» → Сводный отчет",
+    "state": "Группировка по неделям; полный отчёт",
+    "description": "Сделки по этапам и менеджеру, контакты и компании, контакты по менеджерам, задачи по типам и менеджерам; реальные детализационные ссылки.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Сводный отчет — фильтры",
+    "file": "08-consolidated-filter.png",
+    "url": "https://magazinonce.amocrm.ru/stats/consolidated/",
+    "trigger": "Кнопка «Фильтр»",
+    "state": "Панель фильтров открыта; значения не применялись",
+    "description": "Панель условий сводного отчёта и выбора периода; значения не изменялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Сводный отчет — по неделям",
+    "file": "09-consolidated-by-weeks.png",
+    "url": "https://magazinonce.amocrm.ru/stats/consolidated/",
+    "trigger": "График «Сделки» → По неделям",
+    "state": "Группировка по неделям",
+    "description": "Переключение временной группировки графика сделок.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Сводный отчет — детализация сделки",
+    "file": "10-consolidated-drilldown.png",
+    "url": "https://magazinonce.amocrm.ru/leads/list/?type=leads&filter%5Bstatus_id%5D%5B0%5D=90880930",
+    "trigger": "«Этапы продаж» → 1 сделка, 0 ₽",
+    "state": "Список сделок по выбранному этапу",
+    "description": "Переход из сводного отчёта к связанному списку сделок.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика — отчет по сотрудникам",
+    "file": "11-employees.png",
+    "url": "https://magazinonce.amocrm.ru/stats/by_activities/",
+    "trigger": "Меню «Аналитика» → Отчет по сотрудникам",
+    "state": "Сотрудник Алекс; 14.12.2026—20.12.2026",
+    "description": "Сводная строка сотрудника: сделки в работе, примечания, задачи и сумма покупок; фильтры сотрудника и периода.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Отчет по сотрудникам — выбор периода",
+    "file": "12-employees-period.png",
+    "url": "https://magazinonce.amocrm.ru/stats/by_activities/",
+    "trigger": "Фильтр даты в заголовке отчёта",
+    "state": "Открыты варианты периода; дата не изменялась",
+    "description": "Доступные предустановки и контролы выбора дат отчёта по сотрудникам.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Отчет по сотрудникам — выбор сотрудника",
+    "file": "13-employees-selector.png",
+    "url": "https://magazinonce.amocrm.ru/stats/by_activities/",
+    "trigger": "Фильтр сотрудника в заголовке отчёта",
+    "state": "Открыт список сотрудников; выбор не изменялся",
+    "description": "Доступные сотрудники и контрол поиска или выбора.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Отчет по сотрудникам — детализация Алекс",
+    "file": "14-employee-detail.png",
+    "url": "https://magazinonce.amocrm.ru/stats/by_activities/14551786/?from=14.12.2026&to=20.12.2026",
+    "trigger": "Строка сотрудника → Алекс",
+    "state": "partial-loading",
+    "description": "Детальный разбор показателей сотрудника по реальной ссылке из таблицы. Основной отчёт виден; блок «Покупатели» на момент снимка оставался с индикатором загрузки.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика — список событий",
+    "file": "15-events.png",
+    "url": "https://magazinonce.amocrm.ru/events/list/",
+    "trigger": "Меню «Аналитика» → Список событий",
+    "state": "Без дополнительных фильтров; 50 строк на страницу",
+    "description": "Три реальных события: создание сделки и контакта, изменение названия сделки; автор, объект, значения до и после.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Список событий — фильтры",
+    "file": "16-events-filter.png",
+    "url": "https://magazinonce.amocrm.ru/events/list/",
+    "trigger": "Поле «Фильтр» над таблицей событий",
+    "state": "Панель фильтров открыта; значения не применялись",
+    "description": "Предустановки всех, моих, сегодняшних, вчерашних, месячных и security-событий; период, менеджеры, сущности, типы и значения до/после. Значения не применялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика — звонки",
+    "file": "17-calls.png",
+    "url": "https://magazinonce.amocrm.ru/stats/calls/",
+    "trigger": "Меню «Аналитика» → Звонки",
+    "state": "Все группы; по количеству; все звонки; записей нет",
+    "description": "Пояснение отчёта, фильтр групп, переключатели количества/длительности и всех/входящих/исходящих, заглушка графика и пустой список недавних звонков.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Звонки — фильтры",
+    "file": "18-calls-filter.png",
+    "url": "https://magazinonce.amocrm.ru/stats/calls/",
+    "trigger": "Кнопка «Фильтр»",
+    "state": "Панель фильтров открыта; значения не применялись",
+    "description": "Фактическая панель фильтров на маршруте звонков; значения не применялись.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Аналитика — цели по сделкам",
+    "file": "19-goals.png",
+    "url": "https://magazinonce.amocrm.ru/stats/goals/",
+    "trigger": "Меню «Аналитика» → Цели",
+    "state": "Все группы; по бюджету",
+    "description": "Демонстрационный график со строками «Имя пользователя», пояснение, ссылка «Настройки целей», фильтр групп и переключатель метрики; оверлей блокирует интерактивные контролы.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Цели — экран настроек без изменений",
+    "file": "22-goals-settings-readonly.png",
+    "url": "https://magazinonce.amocrm.ru/stats/goals/settings/",
+    "trigger": "Цели → Настройки целей",
+    "state": "Только просмотр; поля и кнопки сохранения не использовались",
+    "description": "Доступный экран настройки целей и его поля; значения не вводились.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Звонки — по длительности",
+    "file": "23-calls-by-duration.png",
+    "url": "https://magazinonce.amocrm.ru/stats/calls/",
+    "trigger": "Переключатель «По длительности»",
+    "state": "Метрика длительности; данных нет",
+    "description": "Пустой график длительности звонков и отсутствие записей в аккаунте.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Звонки — входящие",
+    "file": "24-calls-incoming.png",
+    "url": "https://magazinonce.amocrm.ru/stats/calls/",
+    "trigger": "Недавние звонки → Входящие",
+    "state": "Вкладка входящих; записей нет",
+    "description": "Пустое состояние списка входящих звонков.",
+    "source": "https://magazinonce.amocrm.ru/"
+  },
+  {
+    "title": "Отчет по сотрудникам — прошлая неделя",
+    "file": "25-employees-previous-week.png",
+    "url": "https://magazinonce.amocrm.ru/stats/by_activities/?from=07.12.2026&to=13.12.2026&filter[date_preset]=previous_week",
+    "trigger": "Фильтр даты → За прошлую неделю",
+    "state": "Применён период 07.12.2026—13.12.2026 (прошлая неделя)",
+    "description": "Фактический отчёт сотрудника после изменения периода через видимый фильтр.",
+    "source": "https://magazinonce.amocrm.ru/"
+  }
+]
